@@ -3,7 +3,7 @@
 (() => {
 const hero = document.getElementById('hero'), cv = hero.querySelector('canvas'), c = cv.getContext('2d');
 const calm = matchMedia('(prefers-reduced-motion: reduce)').matches, dpr = Math.min(2, devicePixelRatio || 1);
-let W, H, sites, bonds, nodes, waves = [], mouse = null, trace = [], vis = true, E = 0;
+let W, H, sites, bonds, waves = [], mouse = null, trace = [], vis = true, E = 0;
 function build() {
   W = hero.clientWidth; H = hero.clientHeight; cv.width = W * dpr; cv.height = H * dpr; c.setTransform(dpr, 0, 0, dpr, 0, 0);
   sites = []; bonds = []; const id = new Map(), seen = new Set(), a = Math.max(30, Math.min(46, W / 28)), h = a * Math.sqrt(3);
@@ -12,8 +12,6 @@ function build() {
     const x = i * 2 * a + (j & 1 ? a : 0), y = j * h, p = add(x, y), q = add(x + a, y), r = add(x + a / 2, y + h / 2), u = add(x, y + h), v = add(x + a, y + h);
     for (const [m, n] of [[p, q], [p, r], [q, r], [r, u], [r, v], [u, v]]) { const k = Math.min(m, n) + '-' + Math.max(m, n); if (!seen.has(k)) { seen.add(k); bonds.push([m, n]); } }
   }
-  const L = [...hero.querySelectorAll('.node')]; nodes = [];
-  if (W >= 1100) for (const l of L) { const X = l.dataset.x * W, Y = l.dataset.y * H, s = sites.reduce((m, s) => Math.hypot(s.x - X, s.y - Y) < Math.hypot(m.x - X, m.y - Y) ? s : m); nodes.push(s); l.style.left = s.x + 'px'; l.style.top = s.y + 'px'; }
 }
 function step() {
   for (const s of sites) s.f = 0; E = 0;
@@ -29,7 +27,6 @@ function draw(t) {
     s.e = Math.min(1, e); s.X = s.x + dx; s.Y = s.y + dy; }
   c.lineWidth = 1; for (const [i, j] of bonds) { const p = sites[i], q = sites[j], e = (p.e + q.e) / 2; c.strokeStyle = `rgba(110,190,145,${.2 + e * .6})`; c.beginPath(); c.moveTo(p.X, p.Y); c.lineTo(q.X, q.Y); c.stroke(); }
   for (const s of sites) { const fade = 1; arrow(c, s.X, s.Y, s.th, 8, `rgba(${150 + s.e * 105},${225 - s.e * 15},${180 - s.e * 117},${fade * .75})`); }
-  for (const s of nodes) { c.fillStyle = '#ffd23f'; c.beginPath(); c.arc(s.X, s.Y, 6, 0, 7); c.fill(); }
 }
 function arrow(g, x, y, th, r, col) { const u = Math.cos(th), v = Math.sin(th); g.strokeStyle = g.fillStyle = col; g.lineWidth = 1.6; g.beginPath(); g.moveTo(x - u * r, y - v * r); g.lineTo(x + u * r * .5, y + v * r * .5); g.stroke(); g.beginPath(); g.moveTo(x + u * r, y + v * r); g.lineTo(x + u * r * .2 - v * 3.2, y + v * r * .2 + u * 3.2); g.lineTo(x + u * r * .2 + v * 3.2, y + v * r * .2 - u * 3.2); g.fill(); }
 const fig = id => { const f = document.getElementById('fig-' + id); if (!f) return null; f.width = 180 * dpr; f.height = 110 * dpr; const g = f.getContext('2d'); g.scale(dpr, dpr); return g; };
@@ -53,5 +50,5 @@ else { let n = 0; const pos = e => { const b = cv.getBoundingClientRect(); retur
   (function loop(t) { step(); if (n++ % 3 == 0) { push(); energy(); } if (vis) draw(t || 0); requestAnimationFrame(loop); })();
   new IntersectionObserver(e => vis = e[0].isIntersecting).observe(hero); }
 let w0 = W; addEventListener('resize', () => { if (hero.clientWidth != w0 || hero.clientHeight != H) { w0 = hero.clientWidth; build(); if (calm) { for (let i = 0; i < 360; i++) step(); draw(0); } } });
-document.fonts.ready.then(() => dispatchEvent(new Event('resize')));
+new ResizeObserver(() => dispatchEvent(new Event('resize'))).observe(hero);
 })();

@@ -5,7 +5,7 @@ Plain Jekyll, no theme or extra plugins, so GitHub Pages builds it directly.
 - Page bodies, shared by both languages: `_includes/`. Bangla pages live in `bn/`; papers stay in English.
 - Research interests: `_data/interests.yml`
 - News: `_data/news.yml`
-- Projects: `_data/projects.yml` (add `x`/`y`, from 0 to 1, to put one on the lattice)
+- Projects: `_data/projects.yml`
 - Colors and type: `assets/style.css`
 - Lattice and figures: `assets/kagome.js`
 - Publications: `_data/publications.yml`
