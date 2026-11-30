@@ -2,7 +2,13 @@ en:
   name_html: "<b>Ronit</b> Dutta"
   name: Ronit Dutta
   role: PhD researcher, Singapore University of Technology and Design
-  intro: "I work on optimization, statistical physics and quantum computing. I am interested in correlated lattice and electronic systems: how they order, what their spectra show, and how tensor networks and good optimizers let us simulate them."
+  intro: "I am currently working as a PhD student at the Science, Math and Technology cluster of SUTD, 
+  specializing in quantum simulation. My primary background is in theoretical and computational Physics. 
+  I did my bachelor's and master's from IIT Kharagpur where I ran simulations on molecular and condensed 
+  matter systems using variational methods and also explored topics like graph machine learning, distributed 
+  computing and quantum reservoir computing. Currently, my work heavily involves combinatorial optimization 
+  and tensor network methods. I am also interested in molecular simulations, fermionic systems, condensed 
+  matter simulation, many body physics, and quantum machine learning problems."
   interests: Research interests
   affiliation: Affiliation
   sutd: Singapore University of Technology and Design
