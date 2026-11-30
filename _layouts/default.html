@@ -1,0 +1,8 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{% if page.title %}{{ page.title }} | {% endif %}{{ site.title }}</title><meta name="description" content="{{ site.description }}">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M16 4 29 27H3z' fill='%2307150f' stroke='%23ffd23f' stroke-width='3'/></svg>">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}"></head><body>
+<header class="bar"><a class="me" href="{{ '/' | relative_url }}">{{ site.title }}</a><nav aria-label="Main">{% for n in site.data.nav %}<a href="{{ n.url | relative_url }}"{% if page.url == n.url or page.layout == 'post' and n.name == 'Blog' %} aria-current="page"{% endif %}>{{ n.name }}</a>{% endfor %}</nav></header>
+{{ content }}
+</body></html>

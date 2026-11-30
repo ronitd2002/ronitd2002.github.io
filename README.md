@@ -1,4 +1,12 @@
-# Personal Portfolio
-Visit https://ronitd2002.github.io/
+# ronitd2002.github.io
+Plain Jekyll, no theme or extra plugins, so GitHub Pages builds it directly.
 
-[1](https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site), [2](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site), [3](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site)
+- Bio: `index.html`
+- Research interests: `_data/interests.yml`
+- Projects: `_data/projects.yml` (add `x`/`y`, from 0 to 1, to put one on the lattice)
+- Colors and type: `assets/style.css`
+- Lattice and figures: `assets/kagome.js`
+- Publications: `_data/publications.yml`
+- Contact links: `_data/contact.yml`
+- Menu order: `_data/nav.yml`
+- Blog: add `_posts/YYYY-MM-DD-title.md` starting with a `title:` front matter block. Math goes between `$$` signs.

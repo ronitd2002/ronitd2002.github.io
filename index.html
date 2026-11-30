@@ -1,46 +1,9 @@
-<!doctype html>
-<html lang="en" class="no-js">
-<meta http-equiv="content-type" content="text/html;charset=utf-8" />
-<head>
-   <script src="assets/js/jquery-3.3.1.js"></script>
-   <script> $(function(){ $("#header").load("header.html");$("#sidebar").load("sidebar.html");$("#footer").load("footer.html");});</script>
-   <meta property="og:locale" content="en-US">
-   <meta property="og:site_name" content="Ronit's Webpage">
-   <meta property="og:title" content="Ronit Dutta">
-   <link rel="canonical" href="index.html">
-   <meta property="og:url" content="index.html">
-   <meta property="og:description" content="Ronit Dutta">
-   <script type="application/ld+json"> { "@context" : "http://schema.org", "@type" : "Person", "name" : "Ronit Dutta", "url" : "https://ronitd2002.github.io", "sameAs" : null }</script>
-   <meta name="HandheldFriendly" content="True">
-   <meta name="MobileOptimized" content="320">
-   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-   <meta http-equiv="cleartype" content="on">
-   <script> document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, '') + ' js '; </script> 
-   <! -- CSS -->
-   <link rel="stylesheet" href="assets/css/main.css">   
-   <link rel="stylesheet" href="assets/css/main.bundle.css">
-   <title>Ronit Dutta</title>  
-</head>
-<body>
-	<div id="header"></div>
-	<div id="main" role="main">
-		<div id="sidebar"></div>
-		<article class="page" itemscope itemtype="http://schema.org/CreativeWork" style="padding-right: 4%; padding-left: 2%;">
-			<meta itemprop="headline" content="About me">
-			<meta itemprop="description" content="About me">
-			<div class="page__inner-wrap" style="text-align: justify;  text-justify: inter-word;">
-				<h2 style="font-size: x-large;"><b>About Me</b></h2>
-				<section class="page__content" itemprop="text" style="font-size:17.5px; margin-top: 1%">				
-					<!--<p>I am a visiting researcher at the <a href="https://paganolab.rice.edu/">Trapped Ion Quantum Simulation Lab</a> at Rice University and a physics graduate from IIT Kharagpur. As a student, I have always been passionate about systems that are beautifully complex, presenting a challenge to first model them down to fundamentals, that are often hidden, then taking different routes upwards to study or even control the different phenomena that occur. With this spirit in the form of an algorithm at hand, I have been actively exploring the different interfaces of <b>condensed matter physics, optics</b> <b>and quantum devices</b>.</p>
-					
-					<p>As a basic sciences student in an institute with many engineering departments, I got the opportunity to learn rigorous analytical and experimental methods to study nature. At the same time, I was exposed to various technological avenues like robotics, electronics and machine learning which I have observed sharing a bidirectional transfer of techniques with physics research. Not only have I seen this in practically every one of my projects, but this exposure has also assisted me in determining the areas of physics that I find particularly interesting.</p>
-					
-					<p>Apart from all these so called nerdy stuff, I often spend some time playing classical guitar or editing travel videos.</p>-->
-
-					<p>Ronit is a person.</p>
-				</section>
-			</div>
-		</article>
-	</div>
-</body>
-</html>
+---
+layout: default
+---
+<div class="hero" id="hero"><canvas aria-hidden="true"></canvas><div class="id"><h1>Ronit<br>Dutta</h1><p>PhD researcher<br>Singapore University of Technology and Design</p></div>
+{% for p in site.data.projects %}{% if p.x %}<a class="node" data-x="{{ p.x }}" data-y="{{ p.y }}" href="https://github.com/ronitd2002/{{ p.repo }}">{{ p.label | default: p.name }}</a>{% endif %}{% endfor %}</div>
+<main>
+<section class="lead"><p>I work on optimization, statistical physics and quantum computing. I am interested in correlated lattice and electronic systems: how they order, what their spectra show, and how tensor networks and good optimizers let us simulate them.</p></section>
+<section><h2>Research interests</h2>{% for i in site.data.interests %}<article class="row"><canvas class="fig" id="fig-{{ i.id }}" aria-hidden="true"></canvas><div><h3>{{ i.name }}</h3><p>{{ i.text }}</p></div></article>{% endfor %}</section>
+</main><script src="{{ '/assets/kagome.js' | relative_url }}"></script>

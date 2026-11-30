@@ -1,0 +1,15 @@
+- id: spec
+  name: Spectroscopy
+  text: What the excitations of a system reveal about it. The figure is the spectral function of electrons hopping on the kagome lattice, where the bright horizontal line is its flat band.
+- id: lat
+  name: Correlated lattice and electronic systems
+  text: Frustrated magnets and interacting electrons. On a triangle, three antiferromagnetic spins cannot all oppose each other, and classical planar spins settle at 120°.
+- id: tn
+  name: Tensor networks
+  text: Writing a many-body state as small tensors joined by bonds, so that entanglement decides how hard it is to simulate.
+- id: stat
+  name: Statistical physics
+  text: How order emerges from many noisy parts. The trace is live, showing the energy per bond of the lattice at the top of this page.
+- id: opt
+  name: Optimization
+  text: Hard combinatorial problems treated as a search for the ground states of rugged energy landscapes.

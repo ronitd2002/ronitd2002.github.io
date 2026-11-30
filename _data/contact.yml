@@ -1,0 +1,5 @@
+# Remove the # to show a line
+# - {label: Email, text: you@example.com, url: "mailto:you@example.com"}
+# - {label: Google Scholar, text: Profile, url: "https://scholar.google.com/..."}
+# - {label: LinkedIn, text: Profile, url: "https://www.linkedin.com/in/..."}
+- {label: GitHub, text: ronitd2002, url: "https://github.com/ronitd2002"}

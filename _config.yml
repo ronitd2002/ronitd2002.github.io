@@ -1,0 +1,9 @@
+title: Ronit Dutta
+description: PhD researcher at the Singapore University of Technology and Design
+url: https://ronitd2002.github.io
+baseurl: ""
+exclude: [Gemfile, Gemfile.lock, README.md, vendor]
+permalink: /blog/:year/:title/
+defaults:
+  - scope: {path: "", type: posts}
+    values: {layout: post}

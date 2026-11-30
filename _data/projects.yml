@@ -1,0 +1,43 @@
+- name: QeFEM
+  repo: QeFEM
+  topic: Optimization
+  text: Ongoing work on combinatorial optimization, benchmarked on K2000, Wishart and G-set instances.
+  x: 0.6
+  y: 0.2
+- name: Kagome Heisenberg model
+  label: Kagome thesis
+  repo: kagome-thesis
+  topic: Correlated systems
+  text: Thesis work at IIT Kharagpur using variational quantum algorithms for ground-state properties of the spin-½ kagome Heisenberg model, with SSVQE to look at its energy spectrum.
+  x: 0.72
+  y: 0.44
+- name: Reservoir computing with neutral atoms
+  label: Neutral-atom QRC
+  repo: QRC-Neutral-atom--QOSF
+  topic: Quantum simulation
+  text: QOSF mentorship project with Kenneth Heitritter of qBraid.
+  x: 0.5
+  y: 0.62
+- name: LiH ground-state estimation
+  repo: LiH-ground-state-estimation
+  topic: Electronic structure
+  text: VQE for lithium hydride, using parity mapping and symmetry-based qubit tapering. Term project, IIT Kharagpur, 2023.
+- name: Distributed quantum kernels
+  label: QIntern
+  repo: LDDA-QIntern-2024
+  topic: Quantum machine learning
+  text: QIntern 2024 project mentored by Louis Chen, with Shreyas Patil, Yousra Farhani and Reem Abdel-Salem.
+  x: 0.78
+  y: 0.74
+- name: QROSS with graph neural networks
+  repo: QROSS-GCN-project
+  topic: Optimization
+  text: Graph encodings and GCN training experiments around the QROSS method.
+- name: Walsh-series state preparation
+  repo: QHack-2024-Walsh-Series
+  topic: Quantum algorithms
+  text: Amplitude embedding through Walsh series, for the QHack 2024 open hackathon.
+- name: Beginner's guide to QML
+  repo: qml-guide
+  topic: Notes
+  text: A public guide built around Petruccione and Schuld's book on supervised learning with quantum computers.
