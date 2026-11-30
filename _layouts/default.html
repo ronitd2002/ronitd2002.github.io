@@ -3,7 +3,7 @@
 {% unless page.layout == 'post' %}<link rel="alternate" hreflang="en" href="{{ here | absolute_url }}"><link rel="alternate" hreflang="bn" href="{{ here | prepend: '/bn' | absolute_url }}">{% endunless %}
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M16 4 29 27H3z' fill='%2307150f' stroke='%23ffd23f' stroke-width='3'/></svg>">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Anek+Bangla:wght@300;400;600;700&family=IBM+Plex+Sans:wght@400;600&family=Unbounded:wght@300;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}?v=3"></head><body{% if here == '/' %} class="home"{% endif %}>
+<link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}?v=4"></head><body{% if here == '/' %} class="home"{% endif %}>
 <header class="bar"><div class="col"><a class="me" href="{{ pre | append: '/' | relative_url }}">{{ ui.name }}</a><nav aria-label="{% if L == 'bn' %}প্রধান মেনু{% else %}Main{% endif %}">{% for n in site.data.nav %}<a href="{{ pre | append: n.url | relative_url }}"{% if here == n.url %} aria-current="page"{% endif %}>{% if L == 'bn' %}{{ n.bn }}{% else %}{{ n.name }}{% endif %}</a>{% endfor %}{% if L == 'bn' %}<a class="lang" lang="en" hreflang="en" href="{{ other | relative_url }}">English</a>{% else %}<a class="lang" lang="bn" hreflang="bn" href="{{ other | relative_url }}">বাংলা</a>{% endif %}</nav></div></header>
 {{ content }}
 </body></html>
