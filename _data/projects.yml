@@ -1,7 +1,6 @@
-- name: QeFEM
-  repo: QeFEM
+- name: BDA
   topic: Optimization
-  text: Ongoing work on combinatorial optimization, benchmarked on K2000, Wishart and G-set instances.
+  text: Ongoing work.
   x: 0.6
   y: 0.2
 - name: Kagome Heisenberg model
