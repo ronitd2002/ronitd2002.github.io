@@ -1,6 +1,7 @@
 ---
 layout: default
+lang: en
 title: Blog
 permalink: /blog/
 ---
-<main><section><h1>Blog</h1>{% for p in site.posts %}<article class="proj"><h3><a href="{{ p.url | relative_url }}">{{ p.title }}</a></h3><span>{{ p.date | date: "%-d %B %Y" }}</span></article>{% else %}<p>No posts yet.</p>{% endfor %}</section></main>
+{% include blog.html %}

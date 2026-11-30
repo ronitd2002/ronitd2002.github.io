@@ -13,7 +13,7 @@ function build() {
     for (const [m, n] of [[p, q], [p, r], [q, r], [r, u], [r, v], [u, v]]) { const k = Math.min(m, n) + '-' + Math.max(m, n); if (!seen.has(k)) { seen.add(k); bonds.push([m, n]); } }
   }
   const L = [...hero.querySelectorAll('.node')]; nodes = [];
-  if (W > 700) for (const l of L) { const X = l.dataset.x * W, Y = l.dataset.y * H, s = sites.reduce((m, s) => Math.hypot(s.x - X, s.y - Y) < Math.hypot(m.x - X, m.y - Y) ? s : m); nodes.push(s); l.style.left = s.x + 'px'; l.style.top = s.y + 'px'; }
+  if (W >= 1100) for (const l of L) { const X = l.dataset.x * W, Y = l.dataset.y * H, s = sites.reduce((m, s) => Math.hypot(s.x - X, s.y - Y) < Math.hypot(m.x - X, m.y - Y) ? s : m); nodes.push(s); l.style.left = s.x + 'px'; l.style.top = s.y + 'px'; }
 }
 function step() {
   for (const s of sites) s.f = 0; E = 0;
@@ -28,7 +28,7 @@ function draw(t) {
     if (mouse) { const X = s.x - mouse.x, Y = s.y - mouse.y, d = Math.hypot(X, Y) || 1, g = Math.exp(-((d / 80) ** 2)); dx += X / d * g * 9; dy += Y / d * g * 9; e += g * .8; }
     s.e = Math.min(1, e); s.X = s.x + dx; s.Y = s.y + dy; }
   c.lineWidth = 1; for (const [i, j] of bonds) { const p = sites[i], q = sites[j], e = (p.e + q.e) / 2; c.strokeStyle = `rgba(110,190,145,${.2 + e * .6})`; c.beginPath(); c.moveTo(p.X, p.Y); c.lineTo(q.X, q.Y); c.stroke(); }
-  for (const s of sites) { const fade = W > 700 ? Math.min(1, .25 + Math.max(0, s.x / W - .12) * 1.3) : .4; arrow(c, s.X, s.Y, s.th, 8, `rgba(${150 + s.e * 105},${225 - s.e * 15},${180 - s.e * 117},${fade * .75})`); }
+  for (const s of sites) { const fade = 1; arrow(c, s.X, s.Y, s.th, 8, `rgba(${150 + s.e * 105},${225 - s.e * 15},${180 - s.e * 117},${fade * .75})`); }
   for (const s of nodes) { c.fillStyle = '#ffd23f'; c.beginPath(); c.arc(s.X, s.Y, 6, 0, 7); c.fill(); }
 }
 function arrow(g, x, y, th, r, col) { const u = Math.cos(th), v = Math.sin(th); g.strokeStyle = g.fillStyle = col; g.lineWidth = 1.6; g.beginPath(); g.moveTo(x - u * r, y - v * r); g.lineTo(x + u * r * .5, y + v * r * .5); g.stroke(); g.beginPath(); g.moveTo(x + u * r, y + v * r); g.lineTo(x + u * r * .2 - v * 3.2, y + v * r * .2 + u * 3.2); g.lineTo(x + u * r * .2 + v * 3.2, y + v * r * .2 - u * 3.2); g.fill(); }
@@ -53,4 +53,5 @@ else { let n = 0; const pos = e => { const b = cv.getBoundingClientRect(); retur
   (function loop(t) { step(); if (n++ % 3 == 0) { push(); energy(); } if (vis) draw(t || 0); requestAnimationFrame(loop); })();
   new IntersectionObserver(e => vis = e[0].isIntersecting).observe(hero); }
 let w0 = W; addEventListener('resize', () => { if (hero.clientWidth != w0 || hero.clientHeight != H) { w0 = hero.clientWidth; build(); if (calm) { for (let i = 0; i < 360; i++) step(); draw(0); } } });
+document.fonts.ready.then(() => dispatchEvent(new Event('resize')));
 })();

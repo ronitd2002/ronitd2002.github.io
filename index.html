@@ -1,9 +1,6 @@
 ---
 layout: default
+lang: en
+permalink: /
 ---
-<div class="hero" id="hero"><canvas aria-hidden="true"></canvas><div class="id"><h1>Ronit<br>Dutta</h1><p>PhD researcher<br>Singapore University of Technology and Design</p></div>
-{% for p in site.data.projects %}{% if p.x %}<a class="node" data-x="{{ p.x }}" data-y="{{ p.y }}" href="{% if p.repo %}https://github.com/ronitd2002/{{ p.repo }}{% else %}{{ '/projects/' | relative_url }}{% endif %}">{{ p.label | default: p.name }}</a>{% endif %}{% endfor %}</div>
-<main>
-<section class="lead"><p>I work on optimization, statistical physics and quantum computing. I am interested in correlated lattice and electronic systems: how they order, what their spectra show, and how tensor networks and good optimizers let us simulate them.</p></section>
-<section><h2>Research interests</h2>{% for i in site.data.interests %}<article class="row"><canvas class="fig" id="fig-{{ i.id }}" aria-hidden="true"></canvas><div><h3>{{ i.name }}</h3><p>{{ i.text }}</p></div></article>{% endfor %}</section>
-</main><script src="{{ '/assets/kagome.js' | relative_url }}"></script>
+{% include home.html %}

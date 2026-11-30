@@ -1,7 +1,8 @@
 # ronitd2002.github.io
 Plain Jekyll, no theme or extra plugins, so GitHub Pages builds it directly.
 
-- Bio: `index.html`
+- Bio and interface text, English and Bangla: `_data/ui.yml`
+- Page bodies, shared by both languages: `_includes/`. Bangla pages live in `bn/`; papers stay in English.
 - Research interests: `_data/interests.yml`
 - Projects: `_data/projects.yml` (add `x`/`y`, from 0 to 1, to put one on the lattice)
 - Colors and type: `assets/style.css`

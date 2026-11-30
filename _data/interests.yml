@@ -1,15 +1,25 @@
 - id: spec
   name: Spectroscopy
   text: What the excitations of a system reveal about it. The figure is the spectral function of electrons hopping on the kagome lattice, where the bright horizontal line is its flat band.
+  name_bn: "বর্ণালিবীক্ষণ"
+  text_bn: "কোনো ব্যবস্থার উত্তেজিত অবস্থাগুলি তার সম্পর্কে কী জানায়। ছবিতে কাগোমে ল্যাটিসে চলমান ইলেকট্রনের স্পেকট্রাল ফাংশন; উজ্জ্বল অনুভূমিক রেখাটি তার ফ্ল্যাট ব্যান্ড।"
 - id: lat
   name: Correlated lattice and electronic systems
   text: Frustrated magnets and interacting electrons. On a triangle, three antiferromagnetic spins cannot all oppose each other, and classical planar spins settle at 120°.
+  name_bn: "পারস্পরিক-সম্পর্কযুক্ত ল্যাটিস ও ইলেকট্রন ব্যবস্থা"
+  text_bn: "ফ্রাস্ট্রেটেড চুম্বক ও পরস্পর ক্রিয়াশীল ইলেকট্রন। একটি ত্রিভুজে তিনটি অ্যান্টিফেরোম্যাগনেটিক স্পিন একসঙ্গে পরস্পরের বিপরীতে থাকতে পারে না; ক্লাসিক্যাল সমতলীয় স্পিনগুলি ১২০° কোণে স্থির হয়।"
 - id: tn
   name: Tensor networks
   text: Writing a many-body state as small tensors joined by bonds, so that entanglement decides how hard it is to simulate.
+  name_bn: "টেনসর নেটওয়ার্ক"
+  text_bn: "বহু-কণার অবস্থাকে বন্ড দিয়ে জোড়া ছোট ছোট টেনসর হিসেবে লেখা, যাতে এনট্যাঙ্গলমেন্টই ঠিক করে সিমুলেশন কতটা কঠিন।"
 - id: stat
   name: Statistical physics
   text: How order emerges from many noisy parts. The trace is live, showing the energy per bond of the lattice at the top of this page.
+  name_bn: "পরিসংখ্যানগত পদার্থবিদ্যা"
+  text_bn: "বহু এলোমেলো অংশ থেকে কীভাবে শৃঙ্খলা জন্ম নেয়। রেখাচিত্রটি লাইভ: এই পাতার উপরের ল্যাটিসে বন্ড-প্রতি শক্তি দেখাচ্ছে।"
 - id: opt
   name: Optimization
   text: Hard combinatorial problems treated as a search for the ground states of rugged energy landscapes.
+  name_bn: "অপ্টিমাইজেশন"
+  text_bn: "কঠিন কম্বিনেটোরিয়াল সমস্যাকে এবড়োখেবড়ো শক্তি-ভূমিতে গ্রাউন্ড স্টেট খোঁজার সমস্যা হিসেবে দেখা।"

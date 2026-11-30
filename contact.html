@@ -1,6 +1,7 @@
 ---
 layout: default
+lang: en
 title: Contact
 permalink: /contact/
 ---
-<main><section><h1>Contact</h1><dl><dt>Affiliation</dt><dd>Singapore University of Technology and Design</dd>{% for c in site.data.contact %}<dt>{{ c.label }}</dt><dd><a href="{{ c.url }}">{{ c.text }}</a></dd>{% endfor %}</dl></section></main>
+{% include contact.html %}

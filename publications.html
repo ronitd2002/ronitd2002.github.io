@@ -1,6 +1,7 @@
 ---
 layout: default
+lang: en
 title: Publications
 permalink: /publications/
 ---
-<main><section><h1>Publications</h1>{% for p in site.data.publications %}<article class="proj"><h3>{% if p.url %}<a href="{{ p.url }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</h3><span>{{ p.year }}</span><p>{{ p.authors }}{% if p.venue %}<br>{{ p.venue }}{% endif %}</p></article>{% else %}<p>No publications listed yet.</p>{% endfor %}</section></main>
+{% include publications.html %}

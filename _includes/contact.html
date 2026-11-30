@@ -1,0 +1,1 @@
+{% assign L = page.lang | default: 'en' %}{% assign ui = site.data.ui[L] %}<main class="col"><section><h1>{{ page.title }}</h1><dl><dt>{{ ui.affiliation }}</dt><dd>{{ ui.sutd }}</dd>{% for c in site.data.contact %}<dt>{{ c.label }}</dt><dd><a href="{{ c.url }}">{{ c.text }}</a></dd>{% endfor %}</dl></section></main>
