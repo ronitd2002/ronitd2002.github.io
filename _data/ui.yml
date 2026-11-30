@@ -2,13 +2,7 @@ en:
   name_html: "<b>Ronit</b> Dutta"
   name: Ronit Dutta
   role: PhD researcher, Singapore University of Technology and Design
-  intro: "I am currently working as a PhD student at the Science, Math and Technology cluster of SUTD, 
-  specializing in quantum simulation. My primary background is in theoretical and computational Physics. 
-  I did my bachelor's and master's from IIT Kharagpur where I ran simulations on molecular and condensed 
-  matter systems using variational methods and also explored topics like graph machine learning, distributed 
-  computing and quantum reservoir computing. Currently, my work heavily involves combinatorial optimization 
-  and tensor network methods. I am also interested in molecular simulations, fermionic systems, condensed 
-  matter simulation, many body physics, and quantum machine learning problems."
+  intro: "I work on optimization, statistical physics and quantum computing. I am interested in correlated lattice and electronic systems: how they order, what their spectra show, and how tensor networks and good optimizers let us simulate them."
   interests: Research interests
   affiliation: Affiliation
   sutd: Singapore University of Technology and Design
@@ -18,7 +12,7 @@ bn:
   name_html: "<b>রনিত</b> দত্ত"
   name: রনিত দত্ত
   role: পিএইচডি গবেষক, সিঙ্গাপুর ইউনিভার্সিটি অফ টেকনোলজি অ্যান্ড ডিজাইন
-  intro: "আমি বর্তমানে SUTD-র সায়েন্স, ম্যাথ অ্যান্ড টেকনোলজি ক্লাস্টারে পিএইচডি করছি, আমার বিশেষ ক্ষেত্র কোয়ান্টাম সিমুলেশন। আমার মূল পটভূমি তাত্ত্বিক ও কম্পিউটেশনাল পদার্থবিদ্যায়। আইআইটি খড়্গপুর থেকে আমি স্নাতক ও স্নাতকোত্তর করেছি। সেখানে ভ্যারিয়েশনাল পদ্ধতিতে আণবিক ও ঘনীভূত পদার্থের নানা ব্যবস্থার সিমুলেশন করেছি, পাশাপাশি গ্রাফ মেশিন লার্নিং, ডিস্ট্রিবিউটেড কম্পিউটিং ও কোয়ান্টাম রিজার্ভয়ার কম্পিউটিংয়ের মতো বিষয় নিয়েও চর্চা করেছি। বর্তমানে আমার কাজের বড় অংশ জুড়ে আছে কম্বিনেটোরিয়াল অপ্টিমাইজেশন ও টেনসর নেটওয়ার্ক পদ্ধতি। এছাড়া আণবিক সিমুলেশন, ফার্মিয়নিক ব্যবস্থা, ঘনীভূত পদার্থের সিমুলেশন, বহু-কণা পদার্থবিদ্যা ও কোয়ান্টাম মেশিন লার্নিংয়ের সমস্যাতেও আমার আগ্রহ আছে।"
+  intro: "আমি অপ্টিমাইজেশন, পরিসংখ্যানগত পদার্থবিদ্যা ও কোয়ান্টাম কম্পিউটিং নিয়ে কাজ করি। আমার আগ্রহ পারস্পরিক-সম্পর্কযুক্ত (correlated) ল্যাটিস ও ইলেকট্রন ব্যবস্থায়: সেগুলিতে শৃঙ্খলা কীভাবে গড়ে ওঠে, তাদের বর্ণালি কী জানায়, আর টেনসর নেটওয়ার্ক ও ভালো অপ্টিমাইজারের সাহায্যে কীভাবে তাদের সিমুলেট করা যায়।"
   interests: গবেষণার আগ্রহ
   affiliation: প্রতিষ্ঠান
   sutd: সিঙ্গাপুর ইউনিভার্সিটি অফ টেকনোলজি অ্যান্ড ডিজাইন
