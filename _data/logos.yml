@@ -1,5 +1,7 @@
-# Logos at the bottom of the side panel. Put the image in assets/ and remove the # signs.
-# - name: Singapore University of Technology and Design
-#   image: /assets/logo-sutd.png
-#   url: https://www.sutd.edu.sg
-[]
+# Logos at the bottom of the side panel. Put the image in assets/.
+- name: Centre for Quantum Technologies
+  image: /assets/logo-cqt.png
+  url: https://www.cqt.sg
+- name: Singapore University of Technology and Design
+  image: /assets/logo-sutd.svg
+  url: https://www.sutd.edu.sg

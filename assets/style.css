@@ -19,7 +19,7 @@ dl{display:grid;grid-template-columns:20% 1fr}dt,dd{padding:14px 0;border-bottom
 @media(max-width:700px){.news{display:block}.news dt{border:0;padding-bottom:0}.news dd{padding-top:2px}}
 /* Side panel: name, work, links, photo, menu, logos. Below 1000px it is a top bar, and the profile shows on the home page only. */
 .bar .me b{font-weight:700}.profile,.logos{display:none}.links{display:flex;flex-wrap:wrap;gap:6px}.links a{border:1px solid var(--edge);padding:1px 10px;font-size:15px}.links a:hover{border-color:var(--node)}.photo{display:block;width:100%;height:auto;border:1px solid var(--edge)}
-.logos{flex-wrap:wrap;gap:16px;align-items:center}.logos img{display:block;height:44px;width:auto}
+.logos{flex-wrap:wrap;gap:16px;align-items:center}.logos{gap:10px}.logos a{display:block;padding:7px 10px;border-radius:4px;background:#f4f2ea;border:1px solid transparent}.logos a:hover{border-color:var(--node)}.logos img{display:block;height:30px;width:auto}:root[data-theme=light] .logos a{padding:7px 0;background:none}
 .role{color:var(--fg)}.work{color:var(--soft);margin-top:6px}.links{margin-top:14px}.photo{margin-top:20px}
 @media(max-width:999px){.bar{position:static}.bar .col{flex-wrap:wrap}.home .profile{display:block;order:3;width:100%;max-width:520px;padding:8px 0 20px}.home .photo{max-width:240px}.home .logos{display:flex;order:4;width:100%;padding-bottom:20px}}
 @media(min-width:1000px){body{padding-left:280px}.bar{position:fixed;top:0;bottom:0;left:0;width:280px;border-bottom:0;border-right:1px solid var(--line);overflow-y:auto}
