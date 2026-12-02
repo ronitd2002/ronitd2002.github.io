@@ -1,0 +1,5 @@
+# Logos at the bottom of the side panel. Put the image in assets/ and remove the # signs.
+# - name: Singapore University of Technology and Design
+#   image: /assets/logo-sutd.png
+#   url: https://www.sutd.edu.sg
+[]

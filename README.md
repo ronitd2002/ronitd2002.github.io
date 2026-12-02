@@ -9,6 +9,7 @@ Plain Jekyll, no theme or extra plugins, so GitHub Pages builds it directly.
 - Colors and type: `assets/style.css`
 - Lattice and figures: `assets/kagome.js`
 - Publications: `_data/publications.yml`
-- Contact links: `_data/contact.yml`
+- Contact links (also shown in the side panel): `_data/contact.yml`
+- Logos at the bottom of the side panel: `_data/logos.yml`
 - Menu order: `_data/nav.yml`
 - Blog: add `_posts/YYYY-MM-DD-title.md` starting with a `title:` front matter block. Math goes between `$$` signs.
