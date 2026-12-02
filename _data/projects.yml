@@ -4,3 +4,61 @@
   topic_bn: অপ্টিমাইজেশন
   text: Ongoing work.
   text_bn: কাজ চলছে।
+- name: Kagome Heisenberg model
+  name_bn: কাগোমে হাইজেনবার্গ মডেল
+  topic: Correlated systems
+  topic_bn: পারস্পরিক-সম্পর্কযুক্ত ব্যবস্থা
+  meta: Bachelor's thesis, IIT Kharagpur
+  meta_bn: স্নাতক থিসিস, আইআইটি খড়্গপুর
+  text: On the kagome lattice, neighbouring antiferromagnetic spins sit on corner-sharing triangles and cannot all be satisfied at once. This thesis uses variational quantum algorithms to look for the ground state of the spin-½ Heisenberg model on it. It starts from small clusters such as a triangle and a rectangle, where the variational energy can be checked against the exact lowest eigenvalue, and uses SSVQE to look at the energy spectrum above the ground state.
+  text_bn: কাগোমে ল্যাটিসে প্রতিবেশী অ্যান্টিফেরোম্যাগনেটিক স্পিনগুলি শীর্ষবিন্দুতে জোড়া ত্রিভুজে বসে, তাই সব বন্ডকে একসঙ্গে সন্তুষ্ট করা যায় না। এই থিসিসে ভ্যারিয়েশনাল কোয়ান্টাম অ্যালগরিদম দিয়ে এই ল্যাটিসে স্পিন-½ হাইজেনবার্গ মডেলের গ্রাউন্ড স্টেট খোঁজা হয়েছে। শুরু ত্রিভুজ ও আয়তক্ষেত্রের মতো ছোট ক্লাস্টার দিয়ে, যেখানে ভ্যারিয়েশনাল শক্তিকে সঠিক সর্বনিম্ন আইগেনমানের সঙ্গে মিলিয়ে দেখা যায়। গ্রাউন্ড স্টেটের উপরের শক্তি-বর্ণালি দেখতে ব্যবহার করা হয়েছে SSVQE।
+  tags: [VQE, SSVQE, Error mitigation]
+- name: Reservoir computing with neutral atoms
+  name_bn: নিউট্রাল অ্যাটম দিয়ে রিজার্ভয়ার কম্পিউটিং
+  topic: Quantum simulation
+  topic_bn: কোয়ান্টাম সিমুলেশন
+  meta: QOSF mentorship with Kenneth Heitritter, qBraid
+  meta_bn: QOSF মেন্টরশিপ, মেন্টর Kenneth Heitritter (qBraid)
+  text: In quantum reservoir computing, the natural dynamics of a many-body system does the hard part of a learning task. Data is fed into the system, it evolves without being trained, and only a simple readout of the measured values is fitted. This project looks at arrays of neutral atoms as the reservoir.
+  text_bn: কোয়ান্টাম রিজার্ভয়ার কম্পিউটিংয়ে শেখার কঠিন অংশটা করে দেয় একটি বহু-কণা ব্যবস্থার নিজস্ব গতিবিদ্যা। ব্যবস্থাটিতে ডেটা দেওয়া হয়, কোনো প্রশিক্ষণ ছাড়াই তা বিবর্তিত হয়, আর শেষে মাপা মানগুলির উপর কেবল একটি সরল রিডআউট ফিট করা হয়। এই প্রকল্পে রিজার্ভয়ার হিসেবে নিউট্রাল অ্যাটমের সারি নিয়ে কাজ করা হয়েছে।
+  tags: [Quantum reservoir computing, Neutral atoms]
+- name: LiH ground-state estimation
+  name_bn: LiH অণুর গ্রাউন্ড স্টেট নির্ণয়
+  topic: Electronic structure
+  topic_bn: ইলেকট্রনিক গঠন
+  meta: Term project, Department of Physics, IIT Kharagpur, 2023
+  meta_bn: টার্ম প্রজেক্ট, পদার্থবিদ্যা বিভাগ, আইআইটি খড়্গপুর, ২০২৩
+  text: Estimating the ground-state energy of the lithium hydride molecule with VQE in Qiskit, optimized with SLSQP. The first estimates fell short of reference molecular energies. Using the point symmetries of the molecule to taper off qubits improved them considerably.
+  text_bn: Qiskit-এ VQE ও SLSQP অপ্টিমাইজার ব্যবহার করে লিথিয়াম হাইড্রাইড অণুর গ্রাউন্ড স্টেটের শক্তি নির্ণয়। প্রথম ফলগুলি অণুর রেফারেন্স শক্তির তুলনায় ততটা ভালো ছিল না। অণুর বিন্দু-প্রতিসাম্য কাজে লাগিয়ে কিউবিটের সংখ্যা কমানোয় (qubit tapering) ফল অনেকটাই উন্নত হয়।
+  tags: [VQE, Parity mapping, Qubit tapering, Qiskit]
+- name: Distributed quantum kernels
+  name_bn: ডিস্ট্রিবিউটেড কোয়ান্টাম কার্নেল
+  topic: Quantum machine learning
+  topic_bn: কোয়ান্টাম মেশিন লার্নিং
+  meta: QIntern 2024, mentored by Louis Chen, with Shreyas Patil, Yousra Farhani and Reem Abdel-Salem
+  meta_bn: QIntern ২০২৪, মেন্টর Louis Chen, সহকর্মী Shreyas Patil, Yousra Farhani ও Reem Abdel-Salem
+  text: A quantum kernel measures how similar two data points are by the overlap of the quantum states that encode them. On large datasets the number of pairs grows quickly. This project looks at quantum support vector machines and at distributing the training of quantum kernels.
+  text_bn: দুটি ডেটা-বিন্দু কতটা মেলে, কোয়ান্টাম কার্নেল তা মাপে যে কোয়ান্টাম অবস্থায় সেগুলি এনকোড করা, তাদের ওভারল্যাপ দিয়ে। বড় ডেটাসেটে জোড়ার সংখ্যা দ্রুত বাড়ে। এই প্রকল্পের বিষয় কোয়ান্টাম সাপোর্ট ভেক্টর মেশিন এবং কোয়ান্টাম কার্নেলের প্রশিক্ষণকে ভাগ করে চালানো।
+  tags: [QSVM, Quantum kernels, Distributed training]
+- name: QROSS with graph neural networks
+  name_bn: গ্রাফ নিউরাল নেটওয়ার্ক দিয়ে QROSS
+  topic: Optimization
+  topic_bn: অপ্টিমাইজেশন
+  text: Writing a constrained problem as a QUBO means choosing how strongly to penalize broken constraints, and QUBO solvers are sensitive to that choice. QROSS learns a surrogate of the solver to pick it. These experiments encode problem instances as graphs and train graph convolutional networks around that method.
+  text_bn: শর্তযুক্ত সমস্যাকে QUBO হিসেবে লিখতে গেলে ঠিক করতে হয় শর্ত ভাঙার পেনাল্টি কত হবে, আর QUBO সলভারের ফল এর উপর অনেকটাই নির্ভর করে। QROSS সলভারের একটি সারোগেট মডেল শিখে সেই মান বেছে নেয়। এই পরীক্ষাগুলিতে সমস্যাকে গ্রাফ হিসেবে এনকোড করে পদ্ধতিটিকে ঘিরে গ্রাফ কনভোলিউশনাল নেটওয়ার্ক প্রশিক্ষণ দেওয়া হয়েছে।
+  tags: [QUBO, GCN]
+- name: Walsh-series state preparation
+  name_bn: ওয়ালশ সিরিজ দিয়ে স্টেট প্রিপারেশন
+  topic: Quantum algorithms
+  topic_bn: কোয়ান্টাম অ্যালগরিদম
+  meta: QHack Open Hackathon, February 2024
+  meta_bn: QHack ওপেন হ্যাকাথন, ফেব্রুয়ারি ২০২৪
+  text: Loading a classical vector into the amplitudes of a quantum state is often the expensive first step of an algorithm. This entry works with the Walsh-series approach, where the function to be loaded is written in terms of Walsh functions so that the circuit becomes simpler.
+  text_bn: একটি ক্লাসিক্যাল ভেক্টরকে কোয়ান্টাম অবস্থার অ্যামপ্লিটিউডে তোলা প্রায়ই অ্যালগরিদমের ব্যয়বহুল প্রথম ধাপ। হ্যাকাথনের এই কাজে ব্যবহার করা হয়েছে ওয়ালশ সিরিজ পদ্ধতি, যেখানে ফাংশনটিকে ওয়ালশ ফাংশনের মাধ্যমে লেখা হয়, ফলে সার্কিট সরল হয়।
+  tags: [Amplitude embedding, Walsh series]
+- name: Beginner's guide to QML
+  name_bn: কোয়ান্টাম মেশিন লার্নিংয়ের প্রাথমিক পাঠ
+  topic: Notes
+  topic_bn: নোট
+  text: A public guide for people starting out in quantum machine learning. It leans on Petruccione and Schuld's Supervised Learning with Quantum Computers, with attention to how data gets into a quantum model in the first place.
+  text_bn: যাঁরা কোয়ান্টাম মেশিন লার্নিং শুরু করছেন, তাঁদের জন্য একটি উন্মুক্ত গাইড। মূল অবলম্বন Petruccione ও Schuld-এর বই Supervised Learning with Quantum Computers। ডেটা কীভাবে কোয়ান্টাম মডেলে ঢোকে, সেদিকে বিশেষ নজর দেওয়া হয়েছে।
