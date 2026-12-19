@@ -1,0 +1,5 @@
+# Section headings on the Projects page, in order.
+- {id: phd, name: PhD research, name_bn: পিএইচডি গবেষণা}
+- {id: ug, name: Undergraduate research, name_bn: স্নাতক স্তরের গবেষণা}
+- {id: course, name: Course projects, name_bn: কোর্স প্রকল্প}
+- {id: notes, name: Notes, name_bn: নোট}
