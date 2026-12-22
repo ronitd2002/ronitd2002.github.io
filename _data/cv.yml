@@ -3,7 +3,7 @@
 summary: >-
   PhD researcher at the Singapore University of Technology and Design, in the Science, Mathematics and Technology cluster with Prof. Feng Pan. I build optimization methods that borrow from statistical physics and quantum computing. Before that I studied physics at IIT Kharagpur, where I worked on frustrated magnets, quantum machine learning and detector data.
 summary_bn: >-
-  সিঙ্গাপুর ইউনিভার্সিটি অফ টেকনোলজি অ্যান্ড ডিজাইনের সায়েন্স, ম্যাথমেটিক্স অ্যান্ড টেকনোলজি ক্লাস্টারে অধ্যাপক Feng Pan-এর কাছে পিএইচডি গবেষক। পরিসংখ্যানগত পদার্থবিদ্যা ও কোয়ান্টাম কম্পিউটিংয়ের ধারণা কাজে লাগিয়ে অপ্টিমাইজেশনের পদ্ধতি তৈরি করি। এর আগে আইআইটি খড়্গপুরে পদার্থবিদ্যা পড়েছি; সেখানে কাজ করেছি ফ্রাস্ট্রেটেড চুম্বক, কোয়ান্টাম মেশিন লার্নিং ও ডিটেক্টরের ডেটা নিয়ে।
+  আমি সিঙ্গাপুর ইউনিভার্সিটি অফ টেকনোলজি অ্যান্ড ডিজাইনে পিএইচডি করছি, সায়েন্স, ম্যাথমেটিক্স অ্যান্ড টেকনোলজি ক্লাস্টারে, অধ্যাপক Feng Pan-এর কাছে। স্ট্যাটিস্টিক্যাল ফিজিক্স আর কোয়ান্টাম কম্পিউটিংয়ের আইডিয়া দিয়ে অপ্টিমাইজেশনের পদ্ধতি বানাই। এর আগে আইআইটি খড়্গপুরে ফিজিক্স পড়েছি। সেখানে ফ্রাস্ট্রেটেড ম্যাগনেট, কোয়ান্টাম মেশিন লার্নিং আর ডিটেক্টরের ডেটা নিয়ে কাজ করেছি।
 
 education:
   - date: Sep 2025 – present
@@ -19,13 +19,13 @@ education:
       - "Supervisor: <a href='https://fanerst.github.io'>Prof. Feng Pan</a>"
     points_bn:
       - <a href='https://www.sutd.edu.sg/smt/'>সায়েন্স, ম্যাথমেটিক্স অ্যান্ড টেকনোলজি</a> ক্লাস্টার
-      - "তত্ত্বাবধায়ক: <a href='https://fanerst.github.io'>অধ্যাপক Feng Pan</a>"
+      - "সুপারভাইজার: <a href='https://fanerst.github.io'>অধ্যাপক Feng Pan</a>"
   - date: 2020 – 2025
     date_bn: ২০২০ – ২০২৫
     place: Kharagpur, India
     place_bn: খড়্গপুর, ভারত
     title: Integrated Bachelor (Hons) and Master of Science in Physics
-    title_bn: পদার্থবিদ্যায় ইন্টিগ্রেটেড স্নাতক (অনার্স) ও স্নাতকোত্তর
+    title_bn: ফিজিক্সে ইন্টিগ্রেটেড ব্যাচেলর (অনার্স) ও মাস্টার অফ সায়েন্স
     org: <a href='https://www.iitkgp.ac.in'>Indian Institute of Technology Kharagpur</a>
     org_bn: <a href='https://www.iitkgp.ac.in'>ইন্ডিয়ান ইনস্টিটিউট অফ টেকনোলজি খড়্গপুর</a>
 
@@ -42,20 +42,20 @@ research:
       - Developing a classical, quantum-inspired solver for large binary optimization problems.
       - Testing it on MaxCut benchmarks and on spin glasses with known lowest energies.
     points_bn:
-      - বড় আকারের বাইনারি অপ্টিমাইজেশন সমস্যার জন্য কোয়ান্টাম-অনুপ্রাণিত একটি ক্লাসিক্যাল সলভার তৈরি করছি।
-      - MaxCut বেঞ্চমার্কে এবং জানা সর্বনিম্ন শক্তির স্পিন গ্লাসে সেটি পরীক্ষা করছি।
+      - বড় বাইনারি অপ্টিমাইজেশন সমস্যার জন্য একটা ক্লাসিক্যাল সলভার বানাচ্ছি, আইডিয়াটা কোয়ান্টাম থেকে নেওয়া।
+      - MaxCut বেঞ্চমার্কে আর এমন স্পিন গ্লাসে পরীক্ষা করছি, যাদের সবচেয়ে কম এনার্জি জানা।
   - date: Dec 2024 – Feb 2025
     date_bn: ডিসেম্বর ২০২৪ – ফেব্রুয়ারি ২০২৫
     title: Building a modular framework for Quantum Reservoir Computing
-    title_bn: কোয়ান্টাম রিজার্ভয়ার কম্পিউটিংয়ের জন্য একটি মডুলার ফ্রেমওয়ার্ক নির্মাণ
+    title_bn: কোয়ান্টাম রিজার্ভয়ার কম্পিউটিংয়ের জন্য মডুলার ফ্রেমওয়ার্ক তৈরি
     org: <a href='https://www.qosf.org'>QOSF</a> mentorship with Kenneth Heitritter, <a href='https://www.qbraid.com'>qBraid</a>
     org_bn: <a href='https://www.qosf.org'>QOSF</a> মেন্টরশিপ, মেন্টর Kenneth Heitritter (<a href='https://www.qbraid.com'>qBraid</a>)
     points:
       - Encoded classical data in a neutral-atom Hamiltonian and used measured one- and two-site expectation values as features.
       - Wrote trial implementations for the <a href='https://github.com/qBraid/qbraid-algorithms'>qbraid-algorithms</a> library.
     points_bn:
-      - ক্লাসিক্যাল ডেটাকে নিউট্রাল অ্যাটমের হ্যামিলটোনিয়ানে এনকোড করে এক ও দুই সাইটের মাপা প্রত্যাশিত মানকে ফিচার হিসেবে ব্যবহার করেছি।
-      - <a href='https://github.com/qBraid/qbraid-algorithms'>qbraid-algorithms</a> লাইব্রেরির জন্য পরীক্ষামূলক কোড লিখেছি।
+      - ক্লাসিক্যাল ডেটা নিউট্রাল অ্যাটমের হ্যামিলটোনিয়ানে এনকোড করেছি, আর এক ও দুই সাইটের এক্সপেক্টেশন ভ্যালু মেপে ফিচার হিসেবে ব্যবহার করেছি।
+      - <a href='https://github.com/qBraid/qbraid-algorithms'>qbraid-algorithms</a> লাইব্রেরির জন্য ট্রায়াল কোড লিখেছি।
   - date: Jul – Aug 2024
     date_bn: জুলাই – আগস্ট ২০২৪
     title: Quantum machine learning for large datasets &amp; design automation
@@ -65,29 +65,29 @@ research:
     points:
       - Tested <a href='https://ieeexplore.ieee.org/document/10628264'>CDQKL</a>, which trains a quantum kernel across several processors without sharing raw data. <a href='https://drive.google.com/file/d/1DDWv_ZBBjBFbYO_WNeFyEMwqQzVF0s3Y/view'>Slides</a>.
     points_bn:
-      - <a href='https://ieeexplore.ieee.org/document/10628264'>CDQKL</a> পরীক্ষা করেছি, যা মূল ডেটা ভাগ না করেই কয়েকটি প্রসেসরে একটি কোয়ান্টাম কার্নেলকে প্রশিক্ষণ দেয়। <a href='https://drive.google.com/file/d/1DDWv_ZBBjBFbYO_WNeFyEMwqQzVF0s3Y/view'>স্লাইড</a>।
+      - <a href='https://ieeexplore.ieee.org/document/10628264'>CDQKL</a> পরীক্ষা করেছি। এতে কয়েকটা প্রসেসর মিলে একটা কোয়ান্টাম কার্নেল ট্রেন করে, কিন্তু আসল ডেটা কাউকে দিতে হয় না। <a href='https://drive.google.com/file/d/1DDWv_ZBBjBFbYO_WNeFyEMwqQzVF0s3Y/view'>স্লাইড</a>।
   - date: May 2024
     date_bn: মে ২০২৪
     title: QUBO Relaxation Parameter Optimisation for Surrogate TSP solver model
     title_bn: সারোগেট TSP সলভার মডেলের জন্য QUBO রিল্যাক্সেশন প্যারামিটার অপ্টিমাইজেশন
     org: Research internship with Pawel Gora
-    org_bn: গবেষণা ইন্টার্নশিপ, Pawel Gora-র কাছে
+    org_bn: রিসার্চ ইন্টার্নশিপ, Pawel Gora-র কাছে
     points:
       - Extended <a href='https://arxiv.org/abs/2103.10695'>QROSS</a>, which learns how strongly to enforce the rules of a problem so that the annealer is called less often.
       - Used a graph convolutional network and beam search to generate tours for training.
     points_bn:
-      - <a href='https://arxiv.org/abs/2103.10695'>QROSS</a>-কে এগিয়ে নিয়েছি। পদ্ধতিটি শেখে সমস্যার নিয়মগুলি কতটা জোরে চাপাতে হবে, যাতে অ্যানিলারকে কম বার ডাকতে হয়।
-      - গ্রাফ কনভোলিউশনাল নেটওয়ার্ক ও বিম সার্চ দিয়ে প্রশিক্ষণের জন্য ট্যুর তৈরি করেছি।
+      - <a href='https://arxiv.org/abs/2103.10695'>QROSS</a>-কে আরও এগিয়ে নিয়েছি। সমস্যার নিয়মের উপর কতটা জোর দিতে হবে, এটা সেটা শিখে নেয়। তাই অ্যানিলার কম বার চালাতে হয়।
+      - গ্রাফ কনভোলিউশনাল নেটওয়ার্ক ও বিম সার্চ দিয়ে ট্রেনিংয়ের জন্য ট্যুর বানিয়েছি।
   - date: May 2024
     date_bn: মে ২০২৪
     title: Exploration of Geometric/Group-Invariant QML symmetries for optimization
-    title_bn: অপ্টিমাইজেশনের জন্য জ্যামিতিক/গ্রুপ-ইনভেরিয়েন্ট QML প্রতিসাম্যের অনুসন্ধান
+    title_bn: অপ্টিমাইজেশনের জন্য জিওমেট্রিক/গ্রুপ-ইনভেরিয়েন্ট QML সিমেট্রি নিয়ে কাজ
     org: IBM-GRM internship with Dhiraj Madan, IBM Quantum India
     org_bn: IBM-GRM ইন্টার্নশিপ, Dhiraj Madan-এর সঙ্গে, IBM Quantum India
     points:
       - Studied quantum models that respect the symmetry of their inputs, for molecules and other symmetric systems.
     points_bn:
-      - অণু ও অন্যান্য প্রতিসম ব্যবস্থার জন্য এমন কোয়ান্টাম মডেল নিয়ে কাজ করেছি, যা ইনপুটের প্রতিসাম্য মেনে চলে।
+      - অণু আর অন্য সিমেট্রিক সিস্টেমের জন্য এমন কোয়ান্টাম মডেল নিয়ে কাজ করেছি, যা ইনপুটের সিমেট্রি মেনে চলে।
   - date: Oct 2023
     date_bn: অক্টোবর ২০২৩
     place: Kharagpur, India
@@ -95,37 +95,37 @@ research:
     title: Simulating the kagome lattice using variational quantum algorithm
     title_bn: ভ্যারিয়েশনাল কোয়ান্টাম অ্যালগরিদম দিয়ে কাগোমে ল্যাটিসের সিমুলেশন
     org: <a href='https://www.iitkgp.ac.in/department/PH'>Department of Physics</a>, IIT Kharagpur, with Sonjoy Majumder
-    org_bn: <a href='https://www.iitkgp.ac.in/department/PH'>পদার্থবিদ্যা বিভাগ</a>, আইআইটি খড়্গপুর, Sonjoy Majumder-এর সঙ্গে
+    org_bn: <a href='https://www.iitkgp.ac.in/department/PH'>ফিজিক্স ডিপার্টমেন্ট</a>, আইআইটি খড়্গপুর, Sonjoy Majumder-এর সঙ্গে
     points:
       - Estimated the ground-state energy of the spin-½ Heisenberg antiferromagnet on a 12-site kagome cluster with VQE.
       - Designed a symmetry-preserving ansatz, and used SSVQE and VQD for the states above.
     points_bn:
-      - VQE দিয়ে ১২-সাইটের কাগোমে ক্লাস্টারে স্পিন-½ হাইজেনবার্গ অ্যান্টিফেরোম্যাগনেটের গ্রাউন্ড স্টেটের শক্তি নির্ণয় করেছি।
-      - একটি প্রতিসাম্য-রক্ষাকারী অ্যানজাটস তৈরি করেছি, আর উপরের অবস্থাগুলির জন্য ব্যবহার করেছি SSVQE ও VQD।
+      - VQE দিয়ে ১২-সাইটের কাগোমে ক্লাস্টারে স্পিন-½ হাইজেনবার্গ অ্যান্টিফেরোম্যাগনেটের গ্রাউন্ড স্টেট এনার্জি বের করেছি।
+      - একটা অ্যানজাটস বানিয়েছি যা সিমেট্রি বজায় রাখে, আর উপরের স্টেটগুলোর জন্য SSVQE ও VQD ব্যবহার করেছি।
   - date: May – Jul 2023
     date_bn: মে – জুলাই ২০২৩
     place: Kolkata, India
     place_bn: কলকাতা, ভারত
     title: Statistical Data Analysis of MuCH events in mCBM setup
-    title_bn: mCBM পরীক্ষায় MuCH ইভেন্টের পরিসংখ্যানগত ডেটা বিশ্লেষণ
+    title_bn: mCBM পরীক্ষায় MuCH ইভেন্টের স্ট্যাটিস্টিক্যাল ডেটা অ্যানালিসিস
     org: <a href='https://www.vecc.gov.in'>Variable Energy Cyclotron Centre</a>, with Anand Kumar Dubey
     org_bn: <a href='https://www.vecc.gov.in'>ভেরিয়েবল এনার্জি সাইক্লোট্রন সেন্টার</a>, Anand Kumar Dubey-র সঙ্গে
     points:
       - Cleaned and analysed more than 500 timeslices of heavy-ion beam data from mini-CBM at <a href='https://www.gsi.de/en/'>GSI</a> Darmstadt, in ROOT and C++.
     points_bn:
-      - ডার্মস্টাটের <a href='https://www.gsi.de/en/'>GSI</a>-এ mini-CBM পরীক্ষার ভারী-আয়ন বিমের ৫০০-র বেশি টাইমস্লাইস ROOT ও C++ দিয়ে পরিষ্কার ও বিশ্লেষণ করেছি।
+      - ডার্মস্টাটের <a href='https://www.gsi.de/en/'>GSI</a>-এ mini-CBM পরীক্ষার হেভি-আয়ন বিমের ৫০০-র বেশি টাইমস্লাইস ROOT ও C++ দিয়ে পরিষ্কার করে অ্যানালিসিস করেছি।
   - date: Apr – Jul 2023
     date_bn: এপ্রিল – জুলাই ২০২৩
     title: Sentiment Analysis using dynamic business models
-    title_bn: ডায়নামিক বিজনেস মডেল ব্যবহার করে সেন্টিমেন্ট অ্যানালিসিস
+    title_bn: ডায়নামিক বিজনেস মডেল দিয়ে সেন্টিমেন্ট অ্যানালিসিস
     org: Nottingham Trent University, United Kingdom, with Elmina Homapour
     org_bn: নটিংহ্যাম ট্রেন্ট ইউনিভার্সিটি, যুক্তরাজ্য, Elmina Homapour-এর সঙ্গে
     points:
       - Applied topic modelling and sentiment analysis to reviews of a travel-planning app.
       - Mapped research trends on climate change, sustainable business models and the circular economy.
     points_bn:
-      - একটি ভ্রমণ-পরিকল্পনা অ্যাপের রিভিউতে টপিক মডেলিং ও সেন্টিমেন্ট অ্যানালিসিস করেছি।
-      - জলবায়ু পরিবর্তন, টেকসই ব্যবসায়িক মডেল ও সার্কুলার ইকোনমি নিয়ে গবেষণার গতিপ্রকৃতি বিশ্লেষণ করেছি।
+      - একটা ট্রাভেল প্ল্যানিং অ্যাপের রিভিউতে টপিক মডেলিং ও সেন্টিমেন্ট অ্যানালিসিস করেছি।
+      - ক্লাইমেট চেঞ্জ, সাসটেনেবল বিজনেস মডেল আর সার্কুলার ইকোনমি নিয়ে গবেষণা কোন দিকে যাচ্ছে, সেটা দেখেছি।
 
 presentations:
   - date: Feb 2027
@@ -135,7 +135,7 @@ presentations:
     title: "Bloch Disk Annealing: Quantum-Inspired Method for Large-Scale Binary Optimization"
     title_bn: "Bloch Disk Annealing: Quantum-Inspired Method for Large-Scale Binary Optimization"
     org: Poster, <a href='https://qipconference.org/2027/accepted-posters/#paper-1039'>QIP 2027</a>, with Feng Pan (upcoming)
-    org_bn: পোস্টার, <a href='https://qipconference.org/2027/accepted-posters/#paper-1039'>QIP 2027</a>, Feng Pan-এর সঙ্গে (আসন্ন)
+    org_bn: পোস্টার, <a href='https://qipconference.org/2027/accepted-posters/#paper-1039'>QIP 2027</a>, Feng Pan-এর সঙ্গে (সামনে আছে)
   - date: Oct 2026
     date_bn: অক্টোবর ২০২৬
     place: Singapore
@@ -149,38 +149,38 @@ awards:
   - date: "2024"
     date_bn: "২০২৪"
     title: Best Project and Best Presentation
-    title_bn: সেরা প্রকল্প ও সেরা উপস্থাপনা
+    title_bn: সেরা প্রজেক্ট ও সেরা প্রেজেন্টেশন
     org: QIntern 2024, among more than 500 international applicants. <a href='https://drive.google.com/file/d/1Q03hVRj-vOtckY9rsP9hGy2R8B4wlsU3/view'>Certificates</a>
-    org_bn: QIntern 2024, ৫০০-র বেশি আন্তর্জাতিক আবেদনকারীর মধ্যে। <a href='https://drive.google.com/file/d/1Q03hVRj-vOtckY9rsP9hGy2R8B4wlsU3/view'>সার্টিফিকেট</a>
+    org_bn: QIntern 2024, নানা দেশের ৫০০-র বেশি আবেদনকারীর মধ্যে। <a href='https://drive.google.com/file/d/1Q03hVRj-vOtckY9rsP9hGy2R8B4wlsU3/view'>সার্টিফিকেট</a>
   - date: "2020"
     date_bn: "২০২০"
     title: Top 0.5% in the Joint Entrance Examination
-    title_bn: জয়েন্ট এন্ট্রান্স পরীক্ষায় সেরা ০.৫%-এর মধ্যে
+    title_bn: জয়েন্ট এন্ট্রান্সে (JEE) প্রথম ০.৫%-এর মধ্যে
     org: National entrance examination for engineering and science institutes in India
-    org_bn: ভারতের ইঞ্জিনিয়ারিং ও বিজ্ঞান প্রতিষ্ঠানে ভর্তির সর্বভারতীয় পরীক্ষা
+    org_bn: ভারতের ইঞ্জিনিয়ারিং ও সায়েন্স কলেজে ভর্তির সর্বভারতীয় পরীক্ষা
 
 skills:
-  - {name: Quantum computing, name_bn: কোয়ান্টাম কম্পিউটিং, text: "Quantum algorithms, optimization, quantum machine learning, quantum chemistry", text_bn: "কোয়ান্টাম অ্যালগরিদম, অপ্টিমাইজেশন, কোয়ান্টাম মেশিন লার্নিং, কোয়ান্টাম রসায়ন"}
+  - {name: Quantum computing, name_bn: কোয়ান্টাম কম্পিউটিং, text: "Quantum algorithms, optimization, quantum machine learning, quantum chemistry", text_bn: "কোয়ান্টাম অ্যালগরিদম, অপ্টিমাইজেশন, কোয়ান্টাম মেশিন লার্নিং, কোয়ান্টাম কেমিস্ট্রি"}
   - {name: Quantum software, name_bn: কোয়ান্টাম সফটওয়্যার, text: "Qiskit, PennyLane, Cirq, D-Wave BQM, Classiq"}
   - {name: Machine learning, name_bn: মেশিন লার্নিং, text: "PyTorch, TensorFlow, Keras, scikit-learn"}
   - {name: Programming, name_bn: প্রোগ্রামিং, text: "Python, C, C++, Bash"}
   - {name: Libraries, name_bn: লাইব্রেরি, text: "SciPy, SymPy, Pandas, Matplotlib, Seaborn, OpenCV, NLTK"}
-  - {name: Chemistry tools, name_bn: রসায়নের টুল, text: "Gaussian, Avogadro"}
+  - {name: Chemistry tools, name_bn: কেমিস্ট্রির সফটওয়্যার, text: "Gaussian, Avogadro"}
 
 coursework:
-  - {name: Quantum physics, name_bn: কোয়ান্টাম পদার্থবিদ্যা, text: "Quantum Mechanics I and II, Quantum Optics, Quantum Information Theory, Particle Physics", text_bn: "কোয়ান্টাম মেকানিক্স I ও II, কোয়ান্টাম অপটিক্স, কোয়ান্টাম ইনফরমেশন থিয়োরি, পার্টিকল ফিজিক্স"}
-  - {name: Matter and light, name_bn: পদার্থ ও আলো, text: "Condensed Matter Physics I and II, Magnetic and Superconducting Properties of Materials, Laser Spectroscopy, Optical Fibre Technology", text_bn: "কনডেন্সড ম্যাটার ফিজিক্স I ও II, পদার্থের চৌম্বক ও অতিপরিবাহী ধর্ম, লেজার স্পেকট্রোস্কোপি, অপটিক্যাল ফাইবার টেকনোলজি"}
-  - {name: Statistics and dynamics, name_bn: পরিসংখ্যান ও গতিবিদ্যা, text: "Statistical Physics, Probability and Statistics, Classical Dynamics and Chaos Theory", text_bn: "পরিসংখ্যানগত পদার্থবিদ্যা, সম্ভাবনা ও পরিসংখ্যান, ক্লাসিক্যাল ডায়নামিক্স ও কেয়স থিয়োরি"}
-  - {name: Computation, name_bn: কম্পিউটেশন, text: "Computational Physics, Computational Methods for QM/MM, Design and Analysis of Algorithms", text_bn: "কম্পিউটেশনাল ফিজিক্স, QM/MM-এর কম্পিউটেশনাল পদ্ধতি, অ্যালগরিদমের নকশা ও বিশ্লেষণ"}
+  - {name: Quantum physics, name_bn: কোয়ান্টাম ফিজিক্স, text: "Quantum Mechanics I and II, Quantum Optics, Quantum Information Theory, Particle Physics", text_bn: "কোয়ান্টাম মেকানিক্স I ও II, কোয়ান্টাম অপটিক্স, কোয়ান্টাম ইনফরমেশন থিয়োরি, পার্টিকল ফিজিক্স"}
+  - {name: Matter and light, name_bn: ম্যাটার ও আলো, text: "Condensed Matter Physics I and II, Magnetic and Superconducting Properties of Materials, Laser Spectroscopy, Optical Fibre Technology", text_bn: "কনডেন্সড ম্যাটার ফিজিক্স I ও II, ম্যাগনেটিক ও সুপারকন্ডাক্টিং প্রপার্টিজ অফ মেটেরিয়ালস, লেজার স্পেকট্রোস্কোপি, অপটিক্যাল ফাইবার টেকনোলজি"}
+  - {name: Statistics and dynamics, name_bn: স্ট্যাটিস্টিক্স ও ডায়নামিক্স, text: "Statistical Physics, Probability and Statistics, Classical Dynamics and Chaos Theory", text_bn: "স্ট্যাটিস্টিক্যাল ফিজিক্স, প্রোবাবিলিটি ও স্ট্যাটিস্টিক্স, ক্লাসিক্যাল ডায়নামিক্স ও কেয়স থিয়োরি"}
+  - {name: Computation, name_bn: কম্পিউটেশন, text: "Computational Physics, Computational Methods for QM/MM, Design and Analysis of Algorithms", text_bn: "কম্পিউটেশনাল ফিজিক্স, কম্পিউটেশনাল মেথডস ফর QM/MM, ডিজাইন অ্যান্ড অ্যানালিসিস অফ অ্যালগরিদমস"}
 
 # Order and headings of the page
 sections:
   - {id: contact, name: Contact, name_bn: যোগাযোগ}
   - {id: summary, name: Summary, name_bn: সংক্ষেপে}
-  - {id: education, name: Education, name_bn: শিক্ষা}
+  - {id: education, name: Education, name_bn: পড়াশোনা}
   - {id: research, name: Research experience, name_bn: গবেষণার অভিজ্ঞতা}
-  - {id: presentations, name: Presentations, name_bn: উপস্থাপনা}
+  - {id: presentations, name: Presentations, name_bn: প্রেজেন্টেশন}
   - {id: awards, name: Awards, name_bn: পুরস্কার}
-  - {id: courses, name: Course projects, name_bn: কোর্স প্রকল্প}
-  - {id: skills, name: Skills, name_bn: দক্ষতা}
-  - {id: coursework, name: Coursework, name_bn: পাঠ্য বিষয়}
+  - {id: courses, name: Course projects, name_bn: কোর্স প্রজেক্ট}
+  - {id: skills, name: Skills, name_bn: স্কিল}
+  - {id: coursework, name: Coursework, name_bn: কোর্স}

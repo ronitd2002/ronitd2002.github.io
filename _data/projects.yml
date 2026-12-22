@@ -11,15 +11,15 @@
   topic: Optimization
   topic_bn: অপ্টিমাইজেশন
   meta: With <a href='https://fanerst.github.io'>Feng Pan</a>, SUTD. Accepted as a poster at <a href='https://qipconference.org/2027/accepted-posters/#paper-1039'>QIP 2027</a>
-  meta_bn: <a href='https://fanerst.github.io'>Feng Pan</a>-এর সঙ্গে, SUTD। <a href='https://qipconference.org/2027/accepted-posters/#paper-1039'>QIP 2027</a>-এ পোস্টার হিসেবে গৃহীত
+  meta_bn: <a href='https://fanerst.github.io'>Feng Pan</a>-এর সঙ্গে, SUTD। <a href='https://qipconference.org/2027/accepted-posters/#paper-1039'>QIP 2027</a>-এ পোস্টার হিসেবে সিলেক্ট হয়েছে
   text: >-
     Planning a schedule or balancing a portfolio often comes down to a long list of yes-or-no choices that all affect each other. BDA is a classical solver that borrows from quantum annealing. Each choice is given a qubit state that may be mixed, so it can stay undecided early on, held there by a transverse field and a temperature. As the two are turned down, the choices settle. Thousands of independent copies run side by side on an everyday processor or graphics card, and no quantum computer is needed. We test it on MaxCut benchmarks and on spin glasses built so that the lowest energy is known beforehand.
   text_bn: >-
-    সময়সূচি বানানো বা পোর্টফোলিও সাজানোর মতো সমস্যা প্রায়ই হ্যাঁ-না সিদ্ধান্তের এক লম্বা তালিকায় এসে দাঁড়ায়, যার প্রতিটি অন্যগুলিকে প্রভাবিত করে। BDA একটি ক্লাসিক্যাল সলভার, যার ধারণা এসেছে কোয়ান্টাম অ্যানিলিং থেকে। প্রতিটি সিদ্ধান্তকে দেওয়া হয় একটি কিউবিট অবস্থা, যা মিশ্রও হতে পারে; তাই শুরুতে সেটি অনির্ধারিত থাকতে পারে, আর তাকে সেভাবে ধরে রাখে একটি ট্রান্সভার্স ফিল্ড ও তাপমাত্রা। দুটিকেই ধীরে ধীরে কমালে সিদ্ধান্তগুলি থিতু হয়। হাজার হাজার স্বাধীন প্রতিলিপি সাধারণ প্রসেসর বা গ্রাফিক্স কার্ডে পাশাপাশি চলে, কোয়ান্টাম কম্পিউটার লাগে না। আমরা পদ্ধতিটি পরীক্ষা করি MaxCut বেঞ্চমার্কে এবং এমনভাবে বানানো স্পিন গ্লাসে, যাদের সর্বনিম্ন শক্তি আগে থেকেই জানা।
+    রুটিন বানানো বা কোথায় কত টাকা রাখব ঠিক করা, এরকম অনেক সমস্যা আসলে অনেকগুলো হ্যাঁ-না প্রশ্ন, যার একটার উত্তর অন্যগুলোর উপর প্রভাব ফেলে। BDA একটা ক্লাসিক্যাল সলভার, আইডিয়াটা এসেছে কোয়ান্টাম অ্যানিলিং থেকে। প্রতিটা প্রশ্নের জন্য একটা কিউবিট স্টেট রাখা হয়, যেটা মিক্সড স্টেটও হতে পারে। তাই শুরুতে হ্যাঁ বা না কোনোটাই ঠিক করতে হয় না। ট্রান্সভার্স ফিল্ড আর টেম্পারেচার যত কমানো হয়, উত্তরগুলো তত স্পষ্ট হয়। হাজার হাজার আলাদা কপি একসঙ্গে সাধারণ প্রসেসর বা গ্রাফিক্স কার্ডেই চলে, কোয়ান্টাম কম্পিউটার লাগে না। আমরা এটা পরীক্ষা করি MaxCut বেঞ্চমার্কে, আর এমন স্পিন গ্লাসে যাদের সবচেয়ে কম এনার্জি কত, সেটা আগে থেকেই জানা।
   tags: [QUBO, Quantum-inspired, MaxCut, Spin glasses]
 
 - name: Building a modular framework for Quantum Reservoir Computing
-  name_bn: কোয়ান্টাম রিজার্ভয়ার কম্পিউটিংয়ের জন্য একটি মডুলার ফ্রেমওয়ার্ক নির্মাণ
+  name_bn: কোয়ান্টাম রিজার্ভয়ার কম্পিউটিংয়ের জন্য মডুলার ফ্রেমওয়ার্ক তৈরি
   section: ug
   start: "2024-12"
   date: Dec 2024
@@ -31,7 +31,7 @@
   text: >-
     Most of machine learning is training. A reservoir skips nearly all of it. Each data point, compressed with PCA, is written into the local detunings of a neutral-atom Hamiltonian. The atoms then evolve on their own, and we read out ⟨Z<sub>j</sub>⟩ and ⟨Z<sub>j</sub>Z<sub>k</sub>⟩. The evolved state depends nonlinearly on the input, so N atoms return N + N(N−1)/2 nonlinear features per snapshot, and only a simple classical model is fitted on top. Trial implementations were made for the open-source <a href='https://github.com/qBraid/qbraid-algorithms'>qbraid-algorithms</a> library.
   text_bn: >-
-    মেশিন লার্নিংয়ের বেশির ভাগটাই প্রশিক্ষণ। রিজার্ভয়ার তার প্রায় সবটাই এড়িয়ে যায়। প্রতিটি ডেটা-বিন্দুকে PCA দিয়ে সংক্ষিপ্ত করে নিউট্রাল অ্যাটমের হ্যামিলটোনিয়ানের লোকাল ডিটিউনিংয়ে লেখা হয়। তারপর পরমাণুগুলি নিজেরাই বিবর্তিত হয়, আর আমরা মাপি ⟨Z<sub>j</sub>⟩ ও ⟨Z<sub>j</sub>Z<sub>k</sub>⟩। বিবর্তিত অবস্থা ইনপুটের উপর অরৈখিকভাবে নির্ভর করে, তাই N-টি পরমাণু প্রতি স্ন্যাপশটে ফেরত দেয় N + N(N−1)/2-টি অরৈখিক ফিচার; তার উপর ফিট করা হয় কেবল একটি সরল ক্লাসিক্যাল মডেল। ওপেন-সোর্স <a href='https://github.com/qBraid/qbraid-algorithms'>qbraid-algorithms</a> লাইব্রেরির জন্য পরীক্ষামূলক কোডও লেখা হয়েছে।
+    মেশিন লার্নিংয়ে বেশির ভাগ সময় যায় ট্রেনিংয়ে। রিজার্ভয়ারে ট্রেনিং প্রায় লাগেই না। প্রতিটা ডেটা পয়েন্টকে PCA দিয়ে ছোট করে নিউট্রাল অ্যাটমের হ্যামিলটোনিয়ানের লোকাল ডিটিউনিংয়ে বসানো হয়। তারপর অ্যাটমগুলো নিজের মতো ইভলভ করে, আর আমরা মাপি ⟨Z<sub>j</sub>⟩ আর ⟨Z<sub>j</sub>Z<sub>k</sub>⟩। শেষের স্টেটটা ইনপুটের নন-লিনিয়ার ফাংশন, তাই N-টা অ্যাটম থেকে প্রতি স্ন্যাপশটে N + N(N−1)/2-টা নন-লিনিয়ার ফিচার পাওয়া যায়। তার উপর শুধু একটা সহজ ক্লাসিক্যাল মডেল ফিট করলেই হয়। ওপেন-সোর্স <a href='https://github.com/qBraid/qbraid-algorithms'>qbraid-algorithms</a> লাইব্রেরির জন্য কিছু ট্রায়াল কোডও লেখা হয়েছে।
   tags: [Quantum reservoir computing, Neutral atoms]
 
 - name: Quantum machine learning for large datasets &amp; design automation
@@ -43,11 +43,11 @@
   topic: Quantum machine learning
   topic_bn: কোয়ান্টাম মেশিন লার্নিং
   meta: <a href='https://qworld.net/qintern-2024/'>QIntern 2024</a>, mentored by Louis Chen, with Shreyas Patil, Yousra Farhani and Reem Abdel-Salem. <a href='https://drive.google.com/file/d/1Q03hVRj-vOtckY9rsP9hGy2R8B4wlsU3/view'>Best project and best presentation</a>
-  meta_bn: <a href='https://qworld.net/qintern-2024/'>QIntern 2024</a>, মেন্টর Louis Chen, সহকর্মী Shreyas Patil, Yousra Farhani ও Reem Abdel-Salem। <a href='https://drive.google.com/file/d/1Q03hVRj-vOtckY9rsP9hGy2R8B4wlsU3/view'>সেরা প্রকল্প ও সেরা উপস্থাপনা</a>
+  meta_bn: <a href='https://qworld.net/qintern-2024/'>QIntern 2024</a>, মেন্টর Louis Chen, সঙ্গে Shreyas Patil, Yousra Farhani ও Reem Abdel-Salem। <a href='https://drive.google.com/file/d/1Q03hVRj-vOtckY9rsP9hGy2R8B4wlsU3/view'>সেরা প্রজেক্ট ও সেরা প্রেজেন্টেশন</a>
   text: >-
     A quantum kernel scores two data points by the overlap of the states that encode them, |⟨φ(x)|φ(y)⟩|². Training one on a big dataset is slow, so <a href='https://ieeexplore.ieee.org/document/10628264'>CDQKL</a> splits the job across several quantum processors. Each takes gradient steps on its own data, then averages parameters with its neighbours using a doubly stochastic matrix. That averaging never shifts the network's mean, and no raw data changes hands. In our tests it classified about as well as centralised training and converged in much less time. <a href='https://drive.google.com/file/d/1DDWv_ZBBjBFbYO_WNeFyEMwqQzVF0s3Y/view'>Slides</a>.
   text_bn: >-
-    দুটি ডেটা-বিন্দু কতটা মেলে, কোয়ান্টাম কার্নেল তা মাপে যে দুটি অবস্থায় সেগুলি এনকোড করা, তাদের ওভারল্যাপ |⟨φ(x)|φ(y)⟩|² দিয়ে। বড় ডেটাসেটে এর প্রশিক্ষণ ধীর, তাই <a href='https://ieeexplore.ieee.org/document/10628264'>CDQKL</a> কাজটি কয়েকটি কোয়ান্টাম প্রসেসরে ভাগ করে দেয়। প্রতিটি প্রসেসর নিজের ডেটার উপর গ্রেডিয়েন্ট ধাপ নেয়, তারপর একটি ডাবলি স্টোকাস্টিক ম্যাট্রিক্স দিয়ে প্রতিবেশীদের সঙ্গে প্যারামিটারের গড় করে। এই গড় করায় গোটা নেটওয়ার্কের গড় কখনও সরে না, আর মূল ডেটাও হাতবদল হয় না। আমাদের পরীক্ষায় এটি কেন্দ্রীভূত প্রশিক্ষণের প্রায় সমান ভালো শ্রেণিবিভাগ করেছে, আর কনভার্জ করেছে অনেক কম সময়ে। <a href='https://drive.google.com/file/d/1DDWv_ZBBjBFbYO_WNeFyEMwqQzVF0s3Y/view'>স্লাইড</a>।
+    দুটো ডেটা পয়েন্টের মধ্যে কতটা মিল, কোয়ান্টাম কার্নেল সেটা মাপে তাদের কোয়ান্টাম স্টেটের ওভারল্যাপ দিয়ে, <span style='white-space:nowrap'>|⟨φ(x)|φ(y)⟩|²</span>। ডেটা বড় হলে এর ট্রেনিংয়ে অনেক সময় লাগে। তাই <a href='https://ieeexplore.ieee.org/document/10628264'>CDQKL</a> কাজটা কয়েকটা কোয়ান্টাম প্রসেসরে ভাগ করে দেয়। প্রতিটা প্রসেসর নিজের ডেটায় গ্রেডিয়েন্ট স্টেপ নেয়, তারপর একটা ডাবলি স্টোকাস্টিক ম্যাট্রিক্স দিয়ে পাশের প্রসেসরগুলোর সঙ্গে প্যারামিটারের গড় করে। এতে পুরো নেটওয়ার্কের গড় বদলায় না, আর আসল ডেটাও কাউকে দিতে হয় না। আমাদের পরীক্ষায় এর ক্লাসিফিকেশন সব ডেটা এক জায়গায় রেখে ট্রেনিং করার প্রায় সমান ভালো হয়েছে, আর কনভার্জ করেছে অনেক কম সময়ে। <a href='https://drive.google.com/file/d/1DDWv_ZBBjBFbYO_WNeFyEMwqQzVF0s3Y/view'>স্লাইড</a>।
   tags: [QSVM, Quantum kernels, Distributed training]
 
 - name: QUBO Relaxation Parameter Optimisation for Surrogate TSP solver model
@@ -63,11 +63,11 @@
   text: >-
     To hand the travelling salesman problem to an annealer you write H = H<sub>distance</sub> + A·H<sub>rules</sub>, and a lot hinges on A. Too small and the "tour" skips cities. Too large and the rules drown out the distances. Finding A by trial and error burns solver calls, so, following <a href='https://arxiv.org/abs/2103.10695'>QROSS</a>, we train a surrogate of the solver. It predicts the energy and P<sub>f</sub>, the fraction of solutions that obey the rules, which rises with A along a sigmoid. From these it can suggest a good A for a new instance. A <a href='https://arxiv.org/abs/1906.01227'>graph convolutional network</a> proposes likely edges, and beam search turns them into tours for the training set.
   text_bn: >-
-    ট্রাভেলিং সেলসম্যান সমস্যা অ্যানিলারকে দিতে হলে লিখতে হয় H = H<sub>distance</sub> + A·H<sub>rules</sub>, আর অনেকটাই নির্ভর করে A-র উপর। A খুব ছোট হলে "ট্যুর" শহর বাদ দিয়ে যায়। খুব বড় হলে নিয়মের চাপে দূরত্বের হিসেব হারিয়ে যায়। আন্দাজে A খুঁজতে গেলে সলভারকে বারবার চালাতে হয়। তাই <a href='https://arxiv.org/abs/2103.10695'>QROSS</a>-এর পথ ধরে আমরা সলভারের একটি সারোগেট মডেল প্রশিক্ষণ দিই। সেটি অনুমান করে শক্তি এবং P<sub>f</sub>, অর্থাৎ কত ভাগ সমাধান নিয়ম মানে; A বাড়লে P<sub>f</sub> একটি সিগময়েড রেখা ধরে বাড়ে। এ থেকে নতুন সমস্যার জন্য উপযুক্ত A-র প্রস্তাব পাওয়া যায়। একটি <a href='https://arxiv.org/abs/1906.01227'>গ্রাফ কনভোলিউশনাল নেটওয়ার্ক</a> সম্ভাব্য সংযোগগুলি (edge) বাছে, আর বিম সার্চ সেগুলি জুড়ে প্রশিক্ষণের জন্য ট্যুর বানায়।
+    অ্যানিলার দিয়ে ট্রাভেলিং সেলসম্যান সমস্যা সমাধান করতে গেলে লিখতে হয় H = H<sub>distance</sub> + A·H<sub>rules</sub>। এখানে A কত নেব, সেটা খুব জরুরি। A খুব ছোট হলে কিছু শহর বাদ পড়ে যায়। খুব বড় হলে নিয়মটাই সব হয়ে যায়, দূরত্বের আর গুরুত্ব থাকে না। আন্দাজে A খুঁজতে গেলে সলভার অনেক বার চালাতে হয়। তাই <a href='https://arxiv.org/abs/2103.10695'>QROSS</a>-এর মতো করে আমরা সলভারের একটা সারোগেট মডেল ট্রেন করি। মডেলটা বলে দেয় এনার্জি কত হবে, আর P<sub>f</sub> কত, মানে কত ভাগ সমাধান নিয়ম মানবে। A বাড়লে P<sub>f</sub> সিগময়েডের মতো বাড়ে। এর থেকে নতুন সমস্যার জন্য ভালো A বেছে নেওয়া যায়। কোন কোন শহরের মধ্যে রাস্তা থাকতে পারে, সেটা বলে একটা <a href='https://arxiv.org/abs/1906.01227'>গ্রাফ কনভোলিউশনাল নেটওয়ার্ক</a>। তারপর বিম সার্চ সেগুলো জুড়ে ট্রেনিংয়ের জন্য ট্যুর বানায়।
   tags: [QUBO, GCN, Surrogate model, Beam search]
 
 - name: Exploration of Geometric/Group-Invariant QML symmetries for optimization
-  name_bn: অপ্টিমাইজেশনের জন্য জ্যামিতিক/গ্রুপ-ইনভেরিয়েন্ট QML প্রতিসাম্যের অনুসন্ধান
+  name_bn: অপ্টিমাইজেশনের জন্য জিওমেট্রিক/গ্রুপ-ইনভেরিয়েন্ট QML সিমেট্রি নিয়ে কাজ
   section: ug
   start: "2024-05"
   date: May 2024
@@ -79,7 +79,7 @@
   text: >-
     Rotate a molecule and its energy does not change, so a model should not have to learn that from examples. This project builds the symmetry in. For a group G, discrete or continuous, the model is constrained so that f(g·x) = f(x) for every g in G. Whatever breaks the symmetry is ruled out before training starts, which can mean fewer parameters, less data and quicker convergence.
   text_bn: >-
-    কোনো অণুকে ঘোরালে তার শক্তি বদলায় না, তাই উদাহরণ দেখে মডেলকে সেটা শিখতে হবে কেন? এই প্রকল্পে প্রতিসাম্যটি মডেলের মধ্যেই গেঁথে দেওয়া হয়। বিচ্ছিন্ন বা অবিচ্ছিন্ন যে কোনো গ্রুপ G-র জন্য মডেলকে এমনভাবে বাঁধা হয়, যাতে G-র প্রতিটি g-এর জন্য f(g·x) = f(x) হয়। যা প্রতিসাম্য ভাঙে, তা প্রশিক্ষণ শুরুর আগেই বাদ পড়ে; ফলে কম প্যারামিটার, কম ডেটা ও দ্রুততর কনভার্জেন্স সম্ভব হতে পারে।
+    একটা অণুকে ঘোরালে তার এনার্জি বদলায় না। তাহলে মডেলকে উদাহরণ দেখিয়ে সেটা শেখাতে হবে কেন? এই প্রজেক্টে সিমেট্রিটা মডেলের ভেতরেই বসিয়ে দেওয়া হয়। গ্রুপ G ডিসক্রিট হোক বা কন্টিনিউয়াস, মডেলটা এমনভাবে বানানো হয় যাতে G-র প্রতিটা g-এর জন্য f(g·x) = f(x) হয়। যা সিমেট্রি ভাঙে, তা ট্রেনিং শুরুর আগেই বাদ। এতে প্যারামিটার আর ডেটা কম লাগতে পারে, কনভার্জও তাড়াতাড়ি হতে পারে।
   tags: [Geometric QML, Equivariant models, Group symmetry]
 
 - name: Simulating the kagome lattice using variational quantum algorithm
@@ -89,49 +89,49 @@
   date: Oct 2023
   date_bn: অক্টোবর ২০২৩
   topic: Correlated systems
-  topic_bn: পারস্পরিক-সম্পর্কযুক্ত ব্যবস্থা
+  topic_bn: কোরিলেটেড সিস্টেম
   meta: With Sonjoy Majumder, <a href='https://www.iitkgp.ac.in/department/PH'>Department of Physics</a>, IIT Kharagpur
-  meta_bn: Sonjoy Majumder-এর সঙ্গে, <a href='https://www.iitkgp.ac.in/department/PH'>পদার্থবিদ্যা বিভাগ</a>, আইআইটি খড়্গপুর
+  meta_bn: Sonjoy Majumder-এর সঙ্গে, <a href='https://www.iitkgp.ac.in/department/PH'>ফিজিক্স ডিপার্টমেন্ট</a>, আইআইটি খড়্গপুর
   text: >-
     Three antiferromagnetic spins on a triangle cannot all point opposite to one another, and the kagome lattice is made of nothing but such triangles, joined at their corners. The ground state of its spin-½ Heisenberg model, H = J Σ S<sub>i</sub>·S<sub>j</sub>, is still debated. We went after it with variational quantum circuits, whose energy ⟨ψ(θ)|H|ψ(θ)⟩ can never fall below the true ground-state energy. Triangles and hexagons came first, where the lowest eigenvalue is known exactly, and then a 12-site cluster. A symmetry-preserving ansatz, started from a stabilizer state, carries the XX, YY and ZZ couplings. SSVQE and VQD look above the ground state, towards the spin gap.
   text_bn: >-
-    একটি ত্রিভুজে তিনটি অ্যান্টিফেরোম্যাগনেটিক স্পিন একসঙ্গে পরস্পরের বিপরীতমুখী হতে পারে না, আর কাগোমে ল্যাটিস আগাগোড়া এমন ত্রিভুজ দিয়েই তৈরি, যেগুলি শীর্ষবিন্দুতে জোড়া। এই ল্যাটিসে স্পিন-½ হাইজেনবার্গ মডেল H = J Σ S<sub>i</sub>·S<sub>j</sub>-এর গ্রাউন্ড স্টেট নিয়ে এখনও বিতর্ক আছে। আমরা তা খুঁজেছি ভ্যারিয়েশনাল কোয়ান্টাম সার্কিট দিয়ে, যার শক্তি ⟨ψ(θ)|H|ψ(θ)⟩ কখনও প্রকৃত গ্রাউন্ড স্টেটের শক্তির নিচে নামতে পারে না। শুরু ত্রিভুজ ও ষড়ভুজ দিয়ে, যেখানে সর্বনিম্ন আইগেনমান নিখুঁতভাবে জানা; তারপর ১২-সাইটের একটি ক্লাস্টার। স্টেবিলাইজার অবস্থা থেকে শুরু করা একটি প্রতিসাম্য-রক্ষাকারী অ্যানজাটস XX, YY ও ZZ কাপলিংগুলি বহন করে। গ্রাউন্ড স্টেটের উপরের শক্তিস্তর ও স্পিন গ্যাপ খুঁজতে ব্যবহার করা হয় SSVQE ও VQD।
+    একটা ত্রিভুজে তিনটে অ্যান্টিফেরোম্যাগনেটিক স্পিন একসঙ্গে একে অন্যের উল্টো দিকে থাকতে পারে না। কাগোমে ল্যাটিস পুরোটাই এরকম ত্রিভুজ দিয়ে তৈরি, যেগুলো কোণায় কোণায় জোড়া। এই ল্যাটিসে স্পিন-½ হাইজেনবার্গ মডেল H = J Σ S<sub>i</sub>·S<sub>j</sub>-এর গ্রাউন্ড স্টেট ঠিক কেমন, তা নিয়ে এখনও তর্ক চলছে। আমরা সেটা খুঁজেছি ভ্যারিয়েশনাল কোয়ান্টাম সার্কিট দিয়ে। এতে যে এনার্জি ⟨ψ(θ)|H|ψ(θ)⟩ পাওয়া যায়, সেটা কখনও আসল গ্রাউন্ড স্টেট এনার্জির নিচে যায় না। প্রথমে ত্রিভুজ আর ষড়ভুজ নিয়ে কাজ করেছি, যেখানে সবচেয়ে ছোট আইগেনভ্যালু ঠিক কত, তা জানা। তারপর ১২-সাইটের একটা ক্লাস্টার। একটা অ্যানজাটস বানিয়েছি যা সিমেট্রি বজায় রাখে। সেটা একটা স্টেবিলাইজার স্টেট থেকে শুরু হয়, আর তাতে XX, YY ও ZZ কাপলিং থাকে। গ্রাউন্ড স্টেটের উপরের স্টেট আর স্পিন গ্যাপ খুঁজতে SSVQE ও VQD ব্যবহার করেছি।
   tags: [VQE, SSVQE, VQD, Error mitigation]
 
 - name: Statistical Data Analysis of MuCH events in mCBM setup
-  name_bn: mCBM পরীক্ষায় MuCH ইভেন্টের পরিসংখ্যানগত ডেটা বিশ্লেষণ
+  name_bn: mCBM পরীক্ষায় MuCH ইভেন্টের স্ট্যাটিস্টিক্যাল ডেটা অ্যানালিসিস
   section: ug
   start: "2023-05"
   date: May 2023
   date_bn: মে ২০২৩
   topic: Data analysis
-  topic_bn: ডেটা বিশ্লেষণ
+  topic_bn: ডেটা অ্যানালিসিস
   meta: With Anand Kumar Dubey, <a href='https://www.vecc.gov.in'>Variable Energy Cyclotron Centre</a>, Kolkata
   meta_bn: Anand Kumar Dubey-র সঙ্গে, <a href='https://www.vecc.gov.in'>ভেরিয়েবল এনার্জি সাইক্লোট্রন সেন্টার</a>, কলকাতা
   text: >-
     The muon chambers of mini-CBM, at the SIS18 accelerator of <a href='https://www.gsi.de/en/'>GSI</a> in Darmstadt, have no shutter button. Every hit in their GEM detectors is time-stamped and streamed out, and the physics has to be found afterwards. I worked through more than 500 timeslices of that stream in ROOT and C++, cutting noise, flagging faulty channels, timings and signal values, and tracing correlations, to see how the beam arrives within each spill.
   text_bn: >-
-    জার্মানির ডার্মস্টাটে <a href='https://www.gsi.de/en/'>GSI</a>-এর SIS18 ত্বরকে বসানো mini-CBM-এর মিউয়ন চেম্বারে কোনো শাটার বোতাম নেই। GEM ডিটেক্টরে প্রতিটি হিট সময়ের ছাপসহ অবিরাম বেরিয়ে আসে, পদার্থবিদ্যাটা খুঁজে নিতে হয় পরে। ROOT ও C++ দিয়ে আমি সেই স্রোতের ৫০০-র বেশি টাইমস্লাইস বিশ্লেষণ করেছি: নয়েজ ছেঁটেছি, ত্রুটিপূর্ণ চ্যানেল, সময় ও সংকেতের মান চিহ্নিত করেছি, আর কোরিলেশন খুঁজেছি, যাতে বোঝা যায় প্রতিটি স্পিলে বিম কীভাবে এসে পৌঁছয়।
+    mini-CBM বসানো আছে জার্মানির ডার্মস্টাটে, <a href='https://www.gsi.de/en/'>GSI</a>-এর SIS18 অ্যাক্সিলারেটরে। এর মিউয়ন চেম্বার ক্যামেরার মতো বোতাম টিপে ছবি তোলে না। GEM ডিটেক্টরে যা হিট হয়, সবই সময় লিখে একটানা রেকর্ড হতে থাকে। তার মধ্যে থেকে ফিজিক্সটা পরে খুঁজে নিতে হয়। আমি ROOT আর C++ দিয়ে এরকম ৫০০-র বেশি টাইমস্লাইস দেখেছি। নয়েজ বাদ দিয়েছি, কোন চ্যানেল, টাইমিং বা সিগন্যালে গোলমাল আছে তা চিহ্নিত করেছি, আর কোরিলেশন দেখেছি। উদ্দেশ্য ছিল প্রতিটা স্পিলে বিম কীভাবে আসে, সেটা বোঝা।
   tags: [ROOT, C++, GEM detectors]
 
 - name: Sentiment Analysis using dynamic business models
-  name_bn: ডায়নামিক বিজনেস মডেল ব্যবহার করে সেন্টিমেন্ট অ্যানালিসিস
+  name_bn: ডায়নামিক বিজনেস মডেল দিয়ে সেন্টিমেন্ট অ্যানালিসিস
   section: ug
   start: "2023-04"
   date: Apr 2023
   date_bn: এপ্রিল ২০২৩
   topic: Text analysis
-  topic_bn: টেক্সট বিশ্লেষণ
+  topic_bn: টেক্সট অ্যানালিসিস
   meta: With Elmina Homapour, Nottingham Trent University
   meta_bn: Elmina Homapour-এর সঙ্গে, নটিংহ্যাম ট্রেন্ট ইউনিভার্সিটি
   text: >-
     Two piles of text, one question: what are they about? Reviews of a travel-planning app went through LDA, which treats each review as a mixture of topics, and through LSA and NMF, which factorise the table of word counts. TextBlob scored the mood. Research papers on climate change, sustainable business models and the circular economy were then mapped by country, organisation and year with CiteSpace and VOSviewer.
   text_bn: >-
-    দুই স্তূপ লেখা, প্রশ্ন একটাই: এগুলি কী নিয়ে? একটি ভ্রমণ-পরিকল্পনা অ্যাপের রিভিউ বিশ্লেষণ করা হয়েছে LDA দিয়ে, যা প্রতিটি রিভিউকে কয়েকটি বিষয়ের মিশ্রণ হিসেবে দেখে, এবং LSA ও NMF দিয়ে, যা শব্দ-গণনার সারণিকে উৎপাদকে ভাঙে। লেখার মেজাজ মেপেছে TextBlob। এরপর জলবায়ু পরিবর্তন, টেকসই ব্যবসায়িক মডেল ও সার্কুলার ইকোনমি নিয়ে গবেষণাপত্রগুলিকে CiteSpace ও VOSviewer দিয়ে দেশ, প্রতিষ্ঠান ও বছর অনুযায়ী সাজানো হয়েছে।
+    দু'রকমের অনেক লেখা, প্রশ্ন একটাই: এগুলো কী নিয়ে? প্রথমটা একটা ট্রাভেল প্ল্যানিং অ্যাপের রিভিউ। LDA প্রতিটা রিভিউকে কয়েকটা টপিকের মিশ্রণ হিসেবে দেখে। LSA আর NMF কোন শব্দ কত বার আছে, সেই টেবিলটাকে ফ্যাক্টরাইজ করে। লেখার মুড কেমন, সেটা মেপেছে TextBlob। দ্বিতীয়টা ক্লাইমেট চেঞ্জ, সাসটেনেবল বিজনেস মডেল আর সার্কুলার ইকোনমি নিয়ে রিসার্চ পেপার। CiteSpace আর VOSviewer দিয়ে দেখেছি কোন দেশ, কোন প্রতিষ্ঠান আর কোন বছর থেকে কত কাজ হয়েছে।
   tags: [LDA, LSA, NMF, Scientometrics]
 
 - name: Device breakdown analysis of NMOS &amp; leakage current modeling for high &amp; low-K dielectrics
-  name_bn: NMOS ডিভাইসের ব্রেকডাউন বিশ্লেষণ এবং high ও low-K ডাইইলেকট্রিকে লিকেজ কারেন্টের মডেলিং
+  name_bn: NMOS ডিভাইসের ব্রেকডাউন অ্যানালিসিস এবং high ও low-K ডাইইলেকট্রিকে লিকেজ কারেন্টের মডেলিং
   section: course
   start: "2025-11"
   date: Nov 2025
@@ -139,15 +139,15 @@
   topic: Nanoelectronics
   topic_bn: ন্যানোইলেকট্রনিক্স
   meta: Nanoelectronics, SUTD, with Mohamed Mukhtar and Kang Yufan
-  meta_bn: ন্যানোইলেকট্রনিক্স কোর্স, SUTD, সহকর্মী Mohamed Mukhtar ও Kang Yufan
+  meta_bn: ন্যানোইলেকট্রনিক্স কোর্স, SUTD, সঙ্গে Mohamed Mukhtar ও Kang Yufan
   text: >-
     The oxide in a MOS capacitor is there to block current. Push the field high enough and electrons tunnel through anyway, defects pile up and the film gives way, at first softly, through a thin leaky path, and then for good. We modelled the capacitor on <a href='https://nanohub.org'>nanoHUB</a>, then stressed real ones with voltage sweeps and long holds at constant bias, comparing SiO₂ (κ ≈ 3.9) with Al₂O₃ (κ ≈ 9). Since C = κε₀A/t, a higher κ buys the same capacitance with a thicker film, which should be harder to tunnel through. Our devices were less obliging: the Al₂O₃ leaked more and broke down near 3 V, against 9 to 10 V for SiO₂, probably because the film had more defects and came out thinner than planned.
   text_bn: >-
-    MOS ক্যাপাসিটরে অক্সাইডের কাজ বিদ্যুৎপ্রবাহ আটকানো। কিন্তু তড়িৎক্ষেত্র যথেষ্ট বাড়ালে ইলেকট্রন তবু টানেল করে পেরিয়ে যায়, ত্রুটি জমতে থাকে, আর শেষে স্তরটি হার মানে: প্রথমে আলতোভাবে, একটি সরু লিকেজ-পথ দিয়ে, তারপর পাকাপাকিভাবে। আমরা <a href='https://nanohub.org'>nanoHUB</a>-এ ক্যাপাসিটরটির মডেল করেছি, তারপর আসল ক্যাপাসিটরে ভোল্টেজ সুইপ ও দীর্ঘ সময় স্থির বায়াস দিয়ে SiO₂ (κ ≈ ৩.৯) ও Al₂O₃ (κ ≈ ৯)-এর তুলনা করেছি। যেহেতু C = κε₀A/t, তাই κ বেশি হলে আরও পুরু স্তরেও একই ধারকত্ব পাওয়া যায়, আর পুরু স্তর ভেদ করে টানেল করা কঠিনতর হওয়ার কথা। আমাদের ডিভাইস অবশ্য সে কথা শোনেনি: Al₂O₃-তেই লিকেজ বেশি ছিল, আর সেটি ভেঙেছে প্রায় ৩ V-এ, যেখানে SiO₂ ভেঙেছে ৯ থেকে ১০ V-এ। সম্ভবত স্তরটিতে ত্রুটি বেশি ছিল, আর সেটি পরিকল্পনার চেয়ে পাতলা হয়েছিল।
+    MOS ক্যাপাসিটরে অক্সাইডের কাজ হল কারেন্ট আটকানো। কিন্তু ইলেকট্রিক ফিল্ড খুব বাড়ালে ইলেকট্রন তবুও টানেল করে বেরিয়ে যায়, ডিফেক্ট জমতে থাকে, আর শেষে অক্সাইডটা নষ্ট হয়ে যায়। প্রথমে একটা সরু পথ দিয়ে অল্প লিকেজ হয়, তারপর পুরোপুরি ব্রেকডাউন। আমরা প্রথমে <a href='https://nanohub.org'>nanoHUB</a>-এ ক্যাপাসিটরের মডেল বানিয়েছি। তারপর আসল ক্যাপাসিটরে ভোল্টেজ সুইপ করে, আর অনেকক্ষণ একই বায়াসে রেখে, SiO₂ (κ ≈ ৩.৯) আর Al₂O₃ (κ ≈ ৯)-এর তুলনা করেছি। C = κε₀A/t, তাই κ বেশি হলে অক্সাইড মোটা রেখেও একই ক্যাপাসিট্যান্স পাওয়া যায়। আর মোটা অক্সাইড দিয়ে টানেল করা কঠিন হওয়ার কথা। আমাদের ডিভাইসে হল উল্টোটা: Al₂O₃-তেই লিকেজ বেশি ছিল, আর প্রায় ৩ V-এই ব্রেকডাউন হয়েছে, যেখানে SiO₂-তে হয়েছে ৯ থেকে ১০ V-এ। সম্ভবত Al₂O₃-তে ডিফেক্ট বেশি ছিল, আর সেটা যতটা মোটা হওয়ার কথা ছিল ততটা হয়নি।
   tags: [MOS capacitor, Dielectric breakdown, nanoHUB]
 
 - name: QML for Conspicuity Detection in Production
-  name_bn: উৎপাদনে কনস্পিকিউটি শনাক্তকরণের জন্য QML
+  name_bn: প্রোডাকশনে কনস্পিকিউটি ডিটেকশনের জন্য QML
   section: course
   start: "2024-06"
   date: Jun 2024
@@ -155,11 +155,11 @@
   topic: Quantum machine learning
   topic_bn: কোয়ান্টাম মেশিন লার্নিং
   meta: <a href='https://womanium.org'>Womanium</a> Quantum+AI 2024, with Shreyas Patil
-  meta_bn: <a href='https://womanium.org'>Womanium</a> Quantum+AI 2024, সহকর্মী Shreyas Patil
+  meta_bn: <a href='https://womanium.org'>Womanium</a> Quantum+AI 2024, সঙ্গে Shreyas Patil
   text: >-
     A ladder of small quantum models in PennyLane, each a little harder than the last. First a variational classifier for the <a href='https://github.com/shreyas-p56/QML-for-Conspicuity-Detection-in-Production/tree/main/Task-2'>Iris flowers</a>, then a quanvolutional network for <a href='https://github.com/shreyas-p56/QML-for-Conspicuity-Detection-in-Production/tree/main/Task-3'>handwritten digits</a>, then a quantum network fitted to a <a href='https://github.com/shreyas-p56/QML-for-Conspicuity-Detection-in-Production/tree/main/Task-4'>sine curve</a> next to a classical one. The top rung, still under construction, is a tensor-network classifier for images from aluminium production.
   text_bn: >-
-    PennyLane-এ ছোট ছোট কোয়ান্টাম মডেলের একটি মই, প্রতিটি ধাপ আগেরটির চেয়ে একটু কঠিন। প্রথমে <a href='https://github.com/shreyas-p56/QML-for-Conspicuity-Detection-in-Production/tree/main/Task-2'>Iris ফুলের</a> জন্য একটি ভ্যারিয়েশনাল ক্লাসিফায়ার, তারপর <a href='https://github.com/shreyas-p56/QML-for-Conspicuity-Detection-in-Production/tree/main/Task-3'>হাতে লেখা সংখ্যার</a> জন্য একটি কোয়ানভোলিউশনাল নেটওয়ার্ক, তারপর <a href='https://github.com/shreyas-p56/QML-for-Conspicuity-Detection-in-Production/tree/main/Task-4'>সাইন রেখায়</a> ফিট করা একটি কোয়ান্টাম নেটওয়ার্ক, পাশাপাশি একটি ক্লাসিক্যাল নেটওয়ার্ক। সবচেয়ে উপরের ধাপটি এখনও তৈরি হচ্ছে: অ্যালুমিনিয়াম উৎপাদনের ছবির জন্য একটি টেনসর-নেটওয়ার্ক ক্লাসিফায়ার।
+    PennyLane-এ কয়েকটা ছোট কোয়ান্টাম মডেল, প্রতিটা আগেরটার চেয়ে একটু কঠিন। প্রথমে <a href='https://github.com/shreyas-p56/QML-for-Conspicuity-Detection-in-Production/tree/main/Task-2'>Iris ফুল</a> চেনার জন্য একটা ভ্যারিয়েশনাল ক্লাসিফায়ার। তারপর <a href='https://github.com/shreyas-p56/QML-for-Conspicuity-Detection-in-Production/tree/main/Task-3'>হাতে লেখা সংখ্যা</a> চেনার জন্য একটা কোয়ানভোলিউশনাল নেটওয়ার্ক। তারপর <a href='https://github.com/shreyas-p56/QML-for-Conspicuity-Detection-in-Production/tree/main/Task-4'>সাইন কার্ভ</a> ফিট করার জন্য একটা কোয়ান্টাম নেটওয়ার্ক, পাশাপাশি একটা ক্লাসিক্যাল নেটওয়ার্ক। শেষ ধাপটা এখনও তৈরি হচ্ছে: অ্যালুমিনিয়াম প্রোডাকশনের ছবির জন্য একটা টেনসর নেটওয়ার্ক ক্লাসিফায়ার।
   tags: [PennyLane, Quanvolutional network, Tensor networks]
 
 - name: Amplitude embedding with Walsh Series
@@ -171,49 +171,49 @@
   topic: Quantum algorithms
   topic_bn: কোয়ান্টাম অ্যালগরিদম
   meta: QHack Open Hackathon, with Mainak Roy. <a href='https://github.com/ronitd2002/QHack-2024-Walsh-Series'>Code and report</a>
-  meta_bn: QHack ওপেন হ্যাকাথন, সহকর্মী Mainak Roy। <a href='https://github.com/ronitd2002/QHack-2024-Walsh-Series'>কোড ও রিপোর্ট</a>
+  meta_bn: QHack ওপেন হ্যাকাথন, সঙ্গে Mainak Roy। <a href='https://github.com/ronitd2002/QHack-2024-Walsh-Series'>কোড ও রিপোর্ট</a>
   text: >-
     Writing 2ⁿ arbitrary numbers into the amplitudes of n qubits exactly takes a number of gates that grows exponentially with n. The <a href='https://arxiv.org/abs/2307.08384'>Walsh-series method</a> settles for approximately: expand the function in Walsh functions, apply it through one ancilla qubit, measure, and repeat until it works. A small parameter ε sets the bargain, since lowering it gives a better state but fewer successes. It behaved well in simulation. On IBM hardware our 3-qubit circuit, 482 layers deep, did not survive, perhaps because of its depth and gate noise, perhaps because ε needs retuning for real hardware.
   text_bn: >-
-    n-টি কিউবিটের অ্যামপ্লিটিউডে ইচ্ছেমতো 2ⁿ-টি সংখ্যা নিখুঁতভাবে লিখতে যত গেট লাগে, তা n-এর সঙ্গে সূচকীয় হারে বাড়ে। <a href='https://arxiv.org/abs/2307.08384'>ওয়ালশ সিরিজ পদ্ধতি</a> কাছাকাছি ফলেই সন্তুষ্ট: ফাংশনটিকে ওয়ালশ ফাংশনে ভাঙো, একটি সহায়ক (ancilla) কিউবিটের মাধ্যমে প্রয়োগ করো, মাপো, আর সফল না হওয়া পর্যন্ত আবার করো। একটি ছোট প্যারামিটার ε ঠিক করে দেয় দরকষাকষিটা: ε কমালে অবস্থা আরও নিখুঁত হয়, কিন্তু সাফল্য আসে কম। সিমুলেশনে পদ্ধতিটি ভালোই কাজ করেছে। IBM-এর হার্ডওয়্যারে আমাদের ৩-কিউবিটের, ৪৮২ স্তর গভীর সার্কিটটি টেকেনি; কারণ হতে পারে সার্কিটের গভীরতা ও গেটের নয়েজ, অথবা আসল হার্ডওয়্যারের জন্য ε নতুন করে বাছা দরকার ছিল।
+    n-টা কিউবিটের অ্যামপ্লিটিউডে যেকোনো 2ⁿ-টা সংখ্যা একদম ঠিকঠাক লিখতে হলে গেটের সংখ্যা n-এর সঙ্গে এক্সপোনেনশিয়ালি বাড়ে। <a href='https://arxiv.org/abs/2307.08384'>ওয়ালশ সিরিজের পদ্ধতিতে</a> কাজটা মোটামুটি ঠিকঠাক করা হয়। ফাংশনটাকে ওয়ালশ ফাংশনে ভেঙে একটা অতিরিক্ত (ancilla) কিউবিট দিয়ে অ্যাপ্লাই করা হয়, তারপর মাপা হয়। কাজ না হলে আবার প্রথম থেকে। এখানে ε নামে একটা ছোট প্যারামিটার আছে। ε কমালে স্টেটটা আরও ভালো হয়, কিন্তু সফল হওয়ার সম্ভাবনা কমে। সিমুলেশনে পদ্ধতিটা ভালোই কাজ করেছে। কিন্তু IBM-এর হার্ডওয়্যারে আমাদের ৩-কিউবিটের সার্কিট কাজ করেনি, তার ডেপথ ছিল ৪৮২। হয়তো এত ডেপথ আর গেটের নয়েজের জন্য, অথবা আসল হার্ডওয়্যারের জন্য ε নতুন করে ঠিক করতে হত।
   tags: [Amplitude embedding, Walsh series]
 
 - name: Using VQE to find GSE of LiH molecule
-  name_bn: VQE দিয়ে LiH অণুর গ্রাউন্ড স্টেটের শক্তি (GSE) নির্ণয়
+  name_bn: VQE দিয়ে LiH অণুর গ্রাউন্ড স্টেট এনার্জি (GSE) বের করা
   section: course
   start: "2023-04"
   date: Apr 2023
   date_bn: এপ্রিল ২০২৩
   topic: Electronic structure
-  topic_bn: ইলেকট্রনিক গঠন
+  topic_bn: ইলেকট্রনিক স্ট্রাকচার
   meta: Term project, Department of Physics, IIT Kharagpur, with Saptarshi Mandal, Ayan Hatui and Akash Kumar. <a href='https://github.com/ronitd2002/LiH-ground-state-estimation/tree/main/code'>Code</a>
-  meta_bn: টার্ম প্রজেক্ট, পদার্থবিদ্যা বিভাগ, আইআইটি খড়্গপুর, সহকর্মী Saptarshi Mandal, Ayan Hatui ও Akash Kumar। <a href='https://github.com/ronitd2002/LiH-ground-state-estimation/tree/main/code'>কোড</a>
+  meta_bn: টার্ম প্রজেক্ট, ফিজিক্স ডিপার্টমেন্ট, আইআইটি খড়্গপুর, সঙ্গে Saptarshi Mandal, Ayan Hatui ও Akash Kumar। <a href='https://github.com/ronitd2002/LiH-ground-state-estimation/tree/main/code'>কোড</a>
   text: >-
     Lithium hydride has only four electrons, which makes it good practice for a quantum computer. Using VQE with parity mapping and the SLSQP optimizer, we traced the energy against the distance between the two atoms and found the minimum near 1.5 Å, at −7.882 hartree. Symmetry then does some of the work for free. Each independent Z₂ symmetry of the Hamiltonian fixes one qubit to a known value, ±1, so that qubit can be dropped. That took the problem from 12 qubits to 8 and left the energy almost unchanged.
   text_bn: >-
-    লিথিয়াম হাইড্রাইডে ইলেকট্রন মাত্র চারটি, তাই কোয়ান্টাম কম্পিউটারের হাত পাকানোর পক্ষে অণুটি চমৎকার। প্যারিটি ম্যাপিং ও SLSQP অপ্টিমাইজারসহ VQE ব্যবহার করে আমরা দুই পরমাণুর দূরত্বের সঙ্গে শক্তির রেখাচিত্র এঁকেছি; সর্বনিম্ন শক্তি পাওয়া গেছে প্রায় ১.৫ Å দূরত্বে, −৭.৮৮২ হার্ট্রি। এরপর কিছুটা কাজ বিনা খরচে করে দেয় প্রতিসাম্য। হ্যামিলটোনিয়ানের প্রতিটি স্বাধীন Z₂ প্রতিসাম্য একটি কিউবিটের মান ±1-এ বেঁধে দেয়, তাই সেই কিউবিটটি বাদ দেওয়া যায়। এভাবে ১২টি কিউবিট কমে ৮টি হয়েছে, অথচ শক্তি প্রায় একই থেকেছে।
+    লিথিয়াম হাইড্রাইডে মাত্র চারটে ইলেকট্রন, তাই কোয়ান্টাম কম্পিউটারে হাত পাকানোর জন্য এটা ভালো। আমরা VQE ব্যবহার করেছি, সঙ্গে প্যারিটি ম্যাপিং আর SLSQP অপ্টিমাইজার। দুটো অ্যাটমের দূরত্ব বদলে বদলে এনার্জি কত হয়, সেটা দেখেছি। সবচেয়ে কম এনার্জি পেয়েছি প্রায় ১.৫ Å দূরত্বে, −৭.৮৮২ হার্ট্রি। এরপর সিমেট্রি কাজটা আরও সহজ করে দেয়। হ্যামিলটোনিয়ানের প্রতিটা স্বাধীন Z₂ সিমেট্রির জন্য একটা কিউবিটের মান ±1-এ বাঁধা থাকে, তাই সেই কিউবিটটা বাদ দেওয়া যায়। এভাবে ১২টা কিউবিট কমে ৮টা হয়েছে, কিন্তু এনার্জি প্রায় একই থেকেছে।
   tags: [VQE, Parity mapping, Qubit tapering, Qiskit]
 
 - name: Visualizing Chaotic behavior of the forced Van Der Pol oscillator
-  name_bn: চালিত ভ্যান ডার পোল দোলকের বিশৃঙ্খল আচরণের চিত্রায়ণ
+  name_bn: ফোর্সড ভ্যান ডার পোল অসিলেটরের কেয়টিক আচরণ দেখা
   section: course
   start: "2021-11"
   date: Nov 2021
   date_bn: নভেম্বর ২০২১
   topic: Nonlinear dynamics
-  topic_bn: অরৈখিক গতিবিদ্যা
+  topic_bn: নন-লিনিয়ার ডায়নামিক্স
   meta: Chaos theory, IIT Kharagpur, with Mainak Roy
-  meta_bn: কেয়স থিয়োরি কোর্স, আইআইটি খড়্গপুর, সহকর্মী Mainak Roy
+  meta_bn: কেয়স থিয়োরি কোর্স, আইআইটি খড়্গপুর, সঙ্গে Mainak Roy
   text: >-
     Left alone, the van der Pol oscillator settles into one steady rhythm. Drive it, ẍ + μ(x² − 1)ẋ + x = A sin ωt, and it can lock on, drift, or lose the beat altogether. We photographed it once per drive period. A periodic orbit leaves a few dots, a quasi-periodic one traces a closed curve, and a chaotic one scatters over a strange attractor. Bifurcation diagrams computed in MATLAB show the motion switching between periodic and irregular as A or ω varies, with a period-doubling cascade into chaos in ω. Varying μ alone, in the range we tried, gave no bifurcation.
   text_bn: >-
-    নিজের মতো ছেড়ে দিলে ভ্যান ডার পোল দোলক একটি স্থির ছন্দে থিতু হয়। বাইরে থেকে চালালে, ẍ + μ(x² − 1)ẋ + x = A sin ωt, সে তাল মেলাতে পারে, একটু একটু করে সরে যেতে পারে, আবার তাল পুরোপুরি হারিয়েও ফেলতে পারে। চালক বলের প্রতি পর্যায়ে আমরা একবার করে তার ছবি তুলেছি। পর্যায়বৃত্ত গতি রেখে যায় কয়েকটি বিন্দু, প্রায়-পর্যায়বৃত্ত গতি আঁকে একটি বদ্ধ রেখা, আর বিশৃঙ্খল গতি ছড়িয়ে পড়ে একটি স্ট্রেঞ্জ অ্যাট্রাক্টরের উপর। MATLAB-এ আঁকা বাইফারকেশন চিত্রে দেখা যায়, A বা ω বদলালে গতি কখনও পর্যায়বৃত্ত, কখনও অনিয়মিত হয়, আর ω-র ক্ষেত্রে পর্যায় বারবার দ্বিগুণ হতে হতে বিশৃঙ্খলা আসে। শুধু μ বদলালে, আমাদের পরীক্ষিত পরিসরে, কোনো বাইফারকেশন পাওয়া যায়নি।
+    ভ্যান ডার পোল অসিলেটরকে নিজের মতো ছেড়ে দিলে সেটা কিছুক্ষণ পর একই ছন্দে দুলতে থাকে। কিন্তু বাইরে থেকে ফোর্স দিলে, ẍ + μ(x² − 1)ẋ + x = A sin ωt, কখনও সেই তালে তাল মেলায়, কখনও একটু একটু করে সরে যায়, আবার কখনও তাল একেবারেই কেটে যায়। ফোর্সের প্রতি পিরিয়ডে আমরা একবার করে তার অবস্থান দেখেছি। গতি পিরিয়ডিক হলে কয়েকটা মাত্র বিন্দু পাওয়া যায়, কোয়াসি-পিরিয়ডিক হলে একটা বন্ধ রেখা, আর কেয়টিক হলে বিন্দুগুলো একটা স্ট্রেঞ্জ অ্যাট্রাক্টরের উপর ছড়িয়ে থাকে। MATLAB-এ বাইফারকেশন ডায়াগ্রাম এঁকে দেখেছি, A বা ω বদলালে গতি কখনও পিরিয়ডিক, কখনও এলোমেলো হয়। ω বদলালে পিরিয়ড বারবার দ্বিগুণ হতে হতে কেয়স আসে। শুধু μ বদলে, আমরা যতটা দেখেছি তার মধ্যে, কোনো বাইফারকেশন পাইনি।
   tags: [Bifurcations, Stroboscopic maps, MATLAB]
 
 - name: Beginner's guide to QML
-  name_bn: কোয়ান্টাম মেশিন লার্নিংয়ের প্রাথমিক পাঠ
+  name_bn: কোয়ান্টাম মেশিন লার্নিং শুরু করার গাইড
   section: notes
   topic: Quantum machine learning
   topic_bn: কোয়ান্টাম মেশিন লার্নিং
   text: A public guide for people starting out in quantum machine learning. It leans on Petruccione and Schuld's Supervised Learning with Quantum Computers, with attention to how data gets into a quantum model in the first place.
-  text_bn: যাঁরা কোয়ান্টাম মেশিন লার্নিং শুরু করছেন, তাঁদের জন্য একটি উন্মুক্ত গাইড। মূল অবলম্বন Petruccione ও Schuld-এর বই Supervised Learning with Quantum Computers। ডেটা কীভাবে কোয়ান্টাম মডেলে ঢোকে, সেদিকে বিশেষ নজর দেওয়া হয়েছে।
+  text_bn: যারা কোয়ান্টাম মেশিন লার্নিং শিখতে শুরু করছে, তাদের জন্য একটা গাইড, সবাই পড়তে পারে। বেশির ভাগটাই Petruccione ও Schuld-এর বই Supervised Learning with Quantum Computers থেকে শেখা। ডেটা কীভাবে কোয়ান্টাম মডেলে ঢোকানো হয়, সেটা একটু বেশি করে লেখা আছে।
