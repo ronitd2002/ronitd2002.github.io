@@ -1,5 +1,6 @@
 - {name: Bio, bn: পরিচিতি, url: /}
 - {name: Projects, bn: প্রকল্প, url: /projects/}
 - {name: Publications, bn: প্রকাশনা, url: /publications/}
+- {name: CV, bn: জীবনপঞ্জি, url: /cv/}
 - {name: Contact, bn: যোগাযোগ, url: /contact/}
 - {name: Blog, bn: ব্লগ, url: /blog/}
