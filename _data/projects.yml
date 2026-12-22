@@ -11,7 +11,7 @@
   topic: Optimization
   topic_bn: অপ্টিমাইজেশন
   meta: With <a href='https://fanerst.github.io'>Feng Pan</a>, SUTD. Accepted as a poster at <a href='https://qipconference.org/2027/accepted-posters/#paper-1039'>QIP 2027</a>
-  meta_bn: <a href='https://fanerst.github.io'>Feng Pan</a>-এর সঙ্গে, SUTD। <a href='https://qipconference.org/2027/accepted-posters/#paper-1039'>QIP 2027</a>-এ পোস্টার হিসেবে সিলেক্ট হয়েছে
+  meta_bn: <a href='https://fanerst.github.io'>Feng Pan</a>-এর সঙ্গে, SUTD । <a href='https://qipconference.org/2027/accepted-posters/#paper-1039'>QIP 2027</a>-এ পোস্টার হিসেবে সিলেক্ট হয়েছে
   text: >-
     Planning a schedule or balancing a portfolio often comes down to a long list of yes-or-no choices that all affect each other. BDA is a classical solver that borrows from quantum annealing. Each choice is given a qubit state that may be mixed, so it can stay undecided early on, held there by a transverse field and a temperature. As the two are turned down, the choices settle. Thousands of independent copies run side by side on an everyday processor or graphics card, and no quantum computer is needed. We test it on MaxCut benchmarks and on spin glasses built so that the lowest energy is known beforehand.
   text_bn: >-
@@ -31,7 +31,7 @@
   text: >-
     Most of machine learning is training. A reservoir skips nearly all of it. Each data point, compressed with PCA, is written into the local detunings of a neutral-atom Hamiltonian. The atoms then evolve on their own, and we read out ⟨Z<sub>j</sub>⟩ and ⟨Z<sub>j</sub>Z<sub>k</sub>⟩. The evolved state depends nonlinearly on the input, so N atoms return N + N(N−1)/2 nonlinear features per snapshot, and only a simple classical model is fitted on top. Trial implementations were made for the open-source <a href='https://github.com/qBraid/qbraid-algorithms'>qbraid-algorithms</a> library.
   text_bn: >-
-    মেশিন লার্নিংয়ে বেশির ভাগ সময় যায় ট্রেনিংয়ে। রিজার্ভয়ারে ট্রেনিং প্রায় লাগেই না। প্রতিটা ডেটা পয়েন্টকে PCA দিয়ে ছোট করে নিউট্রাল অ্যাটমের হ্যামিলটোনিয়ানের লোকাল ডিটিউনিংয়ে বসানো হয়। তারপর অ্যাটমগুলো নিজের মতো ইভলভ করে, আর আমরা মাপি ⟨Z<sub>j</sub>⟩ আর ⟨Z<sub>j</sub>Z<sub>k</sub>⟩। শেষের স্টেটটা ইনপুটের নন-লিনিয়ার ফাংশন, তাই N-টা অ্যাটম থেকে প্রতি স্ন্যাপশটে N + N(N−1)/2-টা নন-লিনিয়ার ফিচার পাওয়া যায়। তার উপর শুধু একটা সহজ ক্লাসিক্যাল মডেল ফিট করলেই হয়। ওপেন-সোর্স <a href='https://github.com/qBraid/qbraid-algorithms'>qbraid-algorithms</a> লাইব্রেরির জন্য কিছু ট্রায়াল কোডও লেখা হয়েছে।
+    মেশিন লার্নিংয়ে বেশির ভাগ সময় যায় ট্রেনিংয়ে। রিজার্ভয়ারে ট্রেনিং প্রায় লাগেই না। প্রতিটা ডেটা পয়েন্টকে PCA দিয়ে ছোট করে নিউট্রাল অ্যাটমের হ্যামিলটোনিয়ানের লোকাল ডিটিউনিংয়ে বসানো হয়। তারপর অ্যাটমগুলো নিজের মতো ইভলভ করে, আর আমরা মাপি ⟨Z<sub>j</sub>⟩ আর ⟨Z<sub>j</sub>Z<sub>k</sub>⟩ । শেষের স্টেটটা ইনপুটের নন-লিনিয়ার ফাংশন, তাই N-টা অ্যাটম থেকে প্রতি স্ন্যাপশটে N + N(N−1)/2-টা নন-লিনিয়ার ফিচার পাওয়া যায়। তার উপর শুধু একটা সহজ ক্লাসিক্যাল মডেল ফিট করলেই হয়। ওপেন-সোর্স <a href='https://github.com/qBraid/qbraid-algorithms'>qbraid-algorithms</a> লাইব্রেরির জন্য কিছু ট্রায়াল কোডও লেখা হয়েছে।
   tags: [Quantum reservoir computing, Neutral atoms]
 
 - name: Quantum machine learning for large datasets &amp; design automation
@@ -43,11 +43,11 @@
   topic: Quantum machine learning
   topic_bn: কোয়ান্টাম মেশিন লার্নিং
   meta: <a href='https://qworld.net/qintern-2024/'>QIntern 2024</a>, mentored by Louis Chen, with Shreyas Patil, Yousra Farhani and Reem Abdel-Salem. <a href='https://drive.google.com/file/d/1Q03hVRj-vOtckY9rsP9hGy2R8B4wlsU3/view'>Best project and best presentation</a>
-  meta_bn: <a href='https://qworld.net/qintern-2024/'>QIntern 2024</a>, মেন্টর Louis Chen, সঙ্গে Shreyas Patil, Yousra Farhani ও Reem Abdel-Salem। <a href='https://drive.google.com/file/d/1Q03hVRj-vOtckY9rsP9hGy2R8B4wlsU3/view'>সেরা প্রজেক্ট ও সেরা প্রেজেন্টেশন</a>
+  meta_bn: <a href='https://qworld.net/qintern-2024/'>QIntern 2024</a>, মেন্টর Louis Chen, সঙ্গে Shreyas Patil, Yousra Farhani ও Reem Abdel-Salem । <a href='https://drive.google.com/file/d/1Q03hVRj-vOtckY9rsP9hGy2R8B4wlsU3/view'>সেরা প্রজেক্ট ও সেরা প্রেজেন্টেশন</a>
   text: >-
     A quantum kernel scores two data points by the overlap of the states that encode them, |⟨φ(x)|φ(y)⟩|². Training one on a big dataset is slow, so <a href='https://ieeexplore.ieee.org/document/10628264'>CDQKL</a> splits the job across several quantum processors. Each takes gradient steps on its own data, then averages parameters with its neighbours using a doubly stochastic matrix. That averaging never shifts the network's mean, and no raw data changes hands. In our tests it classified about as well as centralised training and converged in much less time. <a href='https://drive.google.com/file/d/1DDWv_ZBBjBFbYO_WNeFyEMwqQzVF0s3Y/view'>Slides</a>.
   text_bn: >-
-    দুটো ডেটা পয়েন্টের মধ্যে কতটা মিল, কোয়ান্টাম কার্নেল সেটা মাপে তাদের কোয়ান্টাম স্টেটের ওভারল্যাপ দিয়ে, <span style='white-space:nowrap'>|⟨φ(x)|φ(y)⟩|²</span>। ডেটা বড় হলে এর ট্রেনিংয়ে অনেক সময় লাগে। তাই <a href='https://ieeexplore.ieee.org/document/10628264'>CDQKL</a> কাজটা কয়েকটা কোয়ান্টাম প্রসেসরে ভাগ করে দেয়। প্রতিটা প্রসেসর নিজের ডেটায় গ্রেডিয়েন্ট স্টেপ নেয়, তারপর একটা ডাবলি স্টোকাস্টিক ম্যাট্রিক্স দিয়ে পাশের প্রসেসরগুলোর সঙ্গে প্যারামিটারের গড় করে। এতে পুরো নেটওয়ার্কের গড় বদলায় না, আর আসল ডেটাও কাউকে দিতে হয় না। আমাদের পরীক্ষায় এর ক্লাসিফিকেশন সব ডেটা এক জায়গায় রেখে ট্রেনিং করার প্রায় সমান ভালো হয়েছে, আর কনভার্জ করেছে অনেক কম সময়ে। <a href='https://drive.google.com/file/d/1DDWv_ZBBjBFbYO_WNeFyEMwqQzVF0s3Y/view'>স্লাইড</a>।
+    দুটো ডেটা পয়েন্টের মধ্যে কতটা মিল, কোয়ান্টাম কার্নেল সেটা মাপে তাদের কোয়ান্টাম স্টেটের ওভারল্যাপ দিয়ে, <span style='white-space:nowrap'>|⟨φ(x)|φ(y)⟩|²</span> । ডেটা বড় হলে এর ট্রেনিংয়ে অনেক সময় লাগে। তাই <a href='https://ieeexplore.ieee.org/document/10628264'>CDQKL</a> কাজটা কয়েকটা কোয়ান্টাম প্রসেসরে ভাগ করে দেয়। প্রতিটা প্রসেসর নিজের ডেটায় গ্রেডিয়েন্ট স্টেপ নেয়, তারপর একটা ডাবলি স্টোকাস্টিক ম্যাট্রিক্স দিয়ে পাশের প্রসেসরগুলোর সঙ্গে প্যারামিটারের গড় করে। এতে পুরো নেটওয়ার্কের গড় বদলায় না, আর আসল ডেটাও কাউকে দিতে হয় না। আমাদের পরীক্ষায় এর ক্লাসিফিকেশন সব ডেটা এক জায়গায় রেখে ট্রেনিং করার প্রায় সমান ভালো হয়েছে, আর কনভার্জ করেছে অনেক কম সময়ে। <a href='https://drive.google.com/file/d/1DDWv_ZBBjBFbYO_WNeFyEMwqQzVF0s3Y/view'>স্লাইড</a>।
   tags: [QSVM, Quantum kernels, Distributed training]
 
 - name: QUBO Relaxation Parameter Optimisation for Surrogate TSP solver model
@@ -63,7 +63,7 @@
   text: >-
     To hand the travelling salesman problem to an annealer you write H = H<sub>distance</sub> + A·H<sub>rules</sub>, and a lot hinges on A. Too small and the "tour" skips cities. Too large and the rules drown out the distances. Finding A by trial and error burns solver calls, so, following <a href='https://arxiv.org/abs/2103.10695'>QROSS</a>, we train a surrogate of the solver. It predicts the energy and P<sub>f</sub>, the fraction of solutions that obey the rules, which rises with A along a sigmoid. From these it can suggest a good A for a new instance. A <a href='https://arxiv.org/abs/1906.01227'>graph convolutional network</a> proposes likely edges, and beam search turns them into tours for the training set.
   text_bn: >-
-    অ্যানিলার দিয়ে ট্রাভেলিং সেলসম্যান সমস্যা সমাধান করতে গেলে লিখতে হয় H = H<sub>distance</sub> + A·H<sub>rules</sub>। এখানে A কত নেব, সেটা খুব জরুরি। A খুব ছোট হলে কিছু শহর বাদ পড়ে যায়। খুব বড় হলে নিয়মটাই সব হয়ে যায়, দূরত্বের আর গুরুত্ব থাকে না। আন্দাজে A খুঁজতে গেলে সলভার অনেক বার চালাতে হয়। তাই <a href='https://arxiv.org/abs/2103.10695'>QROSS</a>-এর মতো করে আমরা সলভারের একটা সারোগেট মডেল ট্রেন করি। মডেলটা বলে দেয় এনার্জি কত হবে, আর P<sub>f</sub> কত, মানে কত ভাগ সমাধান নিয়ম মানবে। A বাড়লে P<sub>f</sub> সিগময়েডের মতো বাড়ে। এর থেকে নতুন সমস্যার জন্য ভালো A বেছে নেওয়া যায়। কোন কোন শহরের মধ্যে রাস্তা থাকতে পারে, সেটা বলে একটা <a href='https://arxiv.org/abs/1906.01227'>গ্রাফ কনভোলিউশনাল নেটওয়ার্ক</a>। তারপর বিম সার্চ সেগুলো জুড়ে ট্রেনিংয়ের জন্য ট্যুর বানায়।
+    অ্যানিলার দিয়ে ট্রাভেলিং সেলসম্যান সমস্যা সমাধান করতে গেলে লিখতে হয় H = H<sub>distance</sub> + A·H<sub>rules</sub> । এখানে A কত নেব, সেটা খুব জরুরি। A খুব ছোট হলে কিছু শহর বাদ পড়ে যায়। খুব বড় হলে নিয়মটাই সব হয়ে যায়, দূরত্বের আর গুরুত্ব থাকে না। আন্দাজে A খুঁজতে গেলে সলভার অনেক বার চালাতে হয়। তাই <a href='https://arxiv.org/abs/2103.10695'>QROSS</a>-এর মতো করে আমরা সলভারের একটা সারোগেট মডেল ট্রেন করি। মডেলটা বলে দেয় এনার্জি কত হবে, আর P<sub>f</sub> কত, মানে কত ভাগ সমাধান নিয়ম মানবে। A বাড়লে P<sub>f</sub> সিগময়েডের মতো বাড়ে। এর থেকে নতুন সমস্যার জন্য ভালো A বেছে নেওয়া যায়। কোন কোন শহরের মধ্যে রাস্তা থাকতে পারে, সেটা বলে একটা <a href='https://arxiv.org/abs/1906.01227'>গ্রাফ কনভোলিউশনাল নেটওয়ার্ক</a>। তারপর বিম সার্চ সেগুলো জুড়ে ট্রেনিংয়ের জন্য ট্যুর বানায়।
   tags: [QUBO, GCN, Surrogate model, Beam search]
 
 - name: Exploration of Geometric/Group-Invariant QML symmetries for optimization
@@ -127,7 +127,7 @@
   text: >-
     Two piles of text, one question: what are they about? Reviews of a travel-planning app went through LDA, which treats each review as a mixture of topics, and through LSA and NMF, which factorise the table of word counts. TextBlob scored the mood. Research papers on climate change, sustainable business models and the circular economy were then mapped by country, organisation and year with CiteSpace and VOSviewer.
   text_bn: >-
-    দু'রকমের অনেক লেখা, প্রশ্ন একটাই: এগুলো কী নিয়ে? প্রথমটা একটা ট্রাভেল প্ল্যানিং অ্যাপের রিভিউ। LDA প্রতিটা রিভিউকে কয়েকটা টপিকের মিশ্রণ হিসেবে দেখে। LSA আর NMF কোন শব্দ কত বার আছে, সেই টেবিলটাকে ফ্যাক্টরাইজ করে। লেখার মুড কেমন, সেটা মেপেছে TextBlob। দ্বিতীয়টা ক্লাইমেট চেঞ্জ, সাসটেনেবল বিজনেস মডেল আর সার্কুলার ইকোনমি নিয়ে রিসার্চ পেপার। CiteSpace আর VOSviewer দিয়ে দেখেছি কোন দেশ, কোন প্রতিষ্ঠান আর কোন বছর থেকে কত কাজ হয়েছে।
+    দু'রকমের অনেক লেখা, প্রশ্ন একটাই: এগুলো কী নিয়ে? প্রথমটা একটা ট্রাভেল প্ল্যানিং অ্যাপের রিভিউ। LDA প্রতিটা রিভিউকে কয়েকটা টপিকের মিশ্রণ হিসেবে দেখে। LSA আর NMF কোন শব্দ কত বার আছে, সেই টেবিলটাকে ফ্যাক্টরাইজ করে। লেখার মুড কেমন, সেটা মেপেছে TextBlob । দ্বিতীয়টা ক্লাইমেট চেঞ্জ, সাসটেনেবল বিজনেস মডেল আর সার্কুলার ইকোনমি নিয়ে রিসার্চ পেপার। CiteSpace আর VOSviewer দিয়ে দেখেছি কোন দেশ, কোন প্রতিষ্ঠান আর কোন বছর থেকে কত কাজ হয়েছে।
   tags: [LDA, LSA, NMF, Scientometrics]
 
 - name: Device breakdown analysis of NMOS &amp; leakage current modeling for high &amp; low-K dielectrics
@@ -171,7 +171,7 @@
   topic: Quantum algorithms
   topic_bn: কোয়ান্টাম অ্যালগরিদম
   meta: QHack Open Hackathon, with Mainak Roy. <a href='https://github.com/ronitd2002/QHack-2024-Walsh-Series'>Code and report</a>
-  meta_bn: QHack ওপেন হ্যাকাথন, সঙ্গে Mainak Roy। <a href='https://github.com/ronitd2002/QHack-2024-Walsh-Series'>কোড ও রিপোর্ট</a>
+  meta_bn: QHack ওপেন হ্যাকাথন, সঙ্গে Mainak Roy । <a href='https://github.com/ronitd2002/QHack-2024-Walsh-Series'>কোড ও রিপোর্ট</a>
   text: >-
     Writing 2ⁿ arbitrary numbers into the amplitudes of n qubits exactly takes a number of gates that grows exponentially with n. The <a href='https://arxiv.org/abs/2307.08384'>Walsh-series method</a> settles for approximately: expand the function in Walsh functions, apply it through one ancilla qubit, measure, and repeat until it works. A small parameter ε sets the bargain, since lowering it gives a better state but fewer successes. It behaved well in simulation. On IBM hardware our 3-qubit circuit, 482 layers deep, did not survive, perhaps because of its depth and gate noise, perhaps because ε needs retuning for real hardware.
   text_bn: >-
@@ -187,7 +187,7 @@
   topic: Electronic structure
   topic_bn: ইলেকট্রনিক স্ট্রাকচার
   meta: Term project, Department of Physics, IIT Kharagpur, with Saptarshi Mandal, Ayan Hatui and Akash Kumar. <a href='https://github.com/ronitd2002/LiH-ground-state-estimation/tree/main/code'>Code</a>
-  meta_bn: টার্ম প্রজেক্ট, ফিজিক্স ডিপার্টমেন্ট, আইআইটি খড়্গপুর, সঙ্গে Saptarshi Mandal, Ayan Hatui ও Akash Kumar। <a href='https://github.com/ronitd2002/LiH-ground-state-estimation/tree/main/code'>কোড</a>
+  meta_bn: টার্ম প্রজেক্ট, ফিজিক্স ডিপার্টমেন্ট, আইআইটি খড়্গপুর, সঙ্গে Saptarshi Mandal, Ayan Hatui ও Akash Kumar । <a href='https://github.com/ronitd2002/LiH-ground-state-estimation/tree/main/code'>কোড</a>
   text: >-
     Lithium hydride has only four electrons, which makes it good practice for a quantum computer. Using VQE with parity mapping and the SLSQP optimizer, we traced the energy against the distance between the two atoms and found the minimum near 1.5 Å, at −7.882 hartree. Symmetry then does some of the work for free. Each independent Z₂ symmetry of the Hamiltonian fixes one qubit to a known value, ±1, so that qubit can be dropped. That took the problem from 12 qubits to 8 and left the energy almost unchanged.
   text_bn: >-
