@@ -66,8 +66,8 @@ research:
       - Tested <a href='https://ieeexplore.ieee.org/document/10628264'>CDQKL</a>, which trains a quantum kernel across several processors without sharing raw data. <a href='https://drive.google.com/file/d/1DDWv_ZBBjBFbYO_WNeFyEMwqQzVF0s3Y/view'>Slides</a>.
     points_bn:
       - <a href='https://ieeexplore.ieee.org/document/10628264'>CDQKL</a> পরীক্ষা করেছি, যা মূল ডেটা ভাগ না করেই কয়েকটি প্রসেসরে একটি কোয়ান্টাম কার্নেলকে প্রশিক্ষণ দেয়। <a href='https://drive.google.com/file/d/1DDWv_ZBBjBFbYO_WNeFyEMwqQzVF0s3Y/view'>স্লাইড</a>।
-  - date: May 2024 – present
-    date_bn: মে ২০২৪ – বর্তমান
+  - date: May 2024
+    date_bn: মে ২০২৪
     title: QUBO Relaxation Parameter Optimisation for Surrogate TSP solver model
     title_bn: সারোগেট TSP সলভার মডেলের জন্য QUBO রিল্যাক্সেশন প্যারামিটার অপ্টিমাইজেশন
     org: Research internship with Pawel Gora
@@ -78,18 +78,18 @@ research:
     points_bn:
       - <a href='https://arxiv.org/abs/2103.10695'>QROSS</a>-কে এগিয়ে নিয়েছি। পদ্ধতিটি শেখে সমস্যার নিয়মগুলি কতটা জোরে চাপাতে হবে, যাতে অ্যানিলারকে কম বার ডাকতে হয়।
       - গ্রাফ কনভোলিউশনাল নেটওয়ার্ক ও বিম সার্চ দিয়ে প্রশিক্ষণের জন্য ট্যুর তৈরি করেছি।
-  - date: May 2024 – present
-    date_bn: মে ২০২৪ – বর্তমান
+  - date: May 2024
+    date_bn: মে ২০২৪
     title: Exploration of Geometric/Group-Invariant QML symmetries for optimization
     title_bn: অপ্টিমাইজেশনের জন্য জ্যামিতিক/গ্রুপ-ইনভেরিয়েন্ট QML প্রতিসাম্যের অনুসন্ধান
     org: IBM-GRM internship with Dhiraj Madan, IBM Quantum India
     org_bn: IBM-GRM ইন্টার্নশিপ, Dhiraj Madan-এর সঙ্গে, IBM Quantum India
     points:
-      - Studying quantum models that respect the symmetry of their inputs, for molecules and other symmetric systems.
+      - Studied quantum models that respect the symmetry of their inputs, for molecules and other symmetric systems.
     points_bn:
-      - অণু ও অন্যান্য প্রতিসম ব্যবস্থার জন্য এমন কোয়ান্টাম মডেল নিয়ে কাজ, যা ইনপুটের প্রতিসাম্য মেনে চলে।
-  - date: Oct 2023 – present
-    date_bn: অক্টোবর ২০২৩ – বর্তমান
+      - অণু ও অন্যান্য প্রতিসম ব্যবস্থার জন্য এমন কোয়ান্টাম মডেল নিয়ে কাজ করেছি, যা ইনপুটের প্রতিসাম্য মেনে চলে।
+  - date: Oct 2023
+    date_bn: অক্টোবর ২০২৩
     place: Kharagpur, India
     place_bn: খড়্গপুর, ভারত
     title: Simulating the kagome lattice using variational quantum algorithm
