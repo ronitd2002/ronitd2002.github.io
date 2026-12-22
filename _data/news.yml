@@ -16,15 +16,43 @@
   date_bn: ২৯ অক্টোবর ২০২৬
   text: Presented a poster on BDA at the <a href='https://ipsmeeting.org/'>IPS Meeting 2026</a>, the Institute of Physics Singapore's local conference, held at SUTD.
   text_bn: SUTD-তে আয়োজিত ইনস্টিটিউট অফ ফিজিক্স সিঙ্গাপুরের স্থানীয় সম্মেলন <a href='https://ipsmeeting.org/'>IPS Meeting 2026</a>-এ BDA নিয়ে পোস্টার উপস্থাপন করলাম।
+- date: 15 Jul 2025
+  date_bn: ১৫ জুলাই ২০২৫
+  text: Graduated from <a href='https://www.iitkgp.ac.in'>IIT Kharagpur</a> with an integrated BS-MS in Physics.
+  text_bn: <a href='https://www.iitkgp.ac.in'>আইআইটি খড়্গপুর</a> থেকে পদার্থবিদ্যায় ইন্টিগ্রেটেড বিএস-এমএস ডিগ্রি পেলাম।
 - date: 11 Jun 2025
   date_bn: ১১ জুন ২০২৫
   text: Started my PhD at SUTD, in the <a href='https://www.sutd.edu.sg/smt/'>Science, Mathematics and Technology</a> cluster, with <a href='https://fanerst.github.io'>Prof. Feng Pan</a>.
   text_bn: SUTD-র <a href='https://www.sutd.edu.sg/smt/'>সায়েন্স, ম্যাথমেটিক্স অ্যান্ড টেকনোলজি</a> ক্লাস্টারে <a href='https://fanerst.github.io'>অধ্যাপক Feng Pan</a>-এর কাছে পিএইচডি শুরু করলাম।
+- date: Dec 2024
+  date_bn: ডিসেম্বর ২০২৪
+  text: Selected for the <a href='https://www.qosf.org'>QOSF</a> mentorship programme, to explore quantum reservoir computing with neutral atoms under Kenneth Heitritter of <a href='https://www.qbraid.com'>qBraid</a>.
+  text_bn: <a href='https://www.qosf.org'>QOSF</a> মেন্টরশিপ প্রোগ্রামে নির্বাচিত হলাম। <a href='https://www.qbraid.com'>qBraid</a>-এর Kenneth Heitritter-এর কাছে নিউট্রাল অ্যাটম দিয়ে কোয়ান্টাম রিজার্ভয়ার কম্পিউটিং নিয়ে কাজ।
 - date: Jul 2024
   date_bn: জুলাই ২০২৪
   text: Joined <a href='https://qworld.net/qintern-2024/'>QIntern 2024</a>, working on quantum kernels with Louis Chen as mentor. Our team went on to win <a href='https://drive.google.com/file/d/1Q03hVRj-vOtckY9rsP9hGy2R8B4wlsU3/view'>best project and best presentation</a>.
   text_bn: Louis Chen-এর মেন্টরশিপে কোয়ান্টাম কার্নেল নিয়ে কাজ করতে <a href='https://qworld.net/qintern-2024/'>QIntern 2024</a>-এ যোগ দিলাম। পরে আমাদের দল জিতে নেয় <a href='https://drive.google.com/file/d/1Q03hVRj-vOtckY9rsP9hGy2R8B4wlsU3/view'>সেরা প্রকল্প ও সেরা উপস্থাপনার পুরস্কার</a>।
+- date: May 2024
+  date_bn: মে ২০২৪
+  text: Began a research internship with Pawel Gora, extending <a href='https://arxiv.org/abs/2103.10695'>QROSS</a> to solve the travelling salesman problem with fewer calls to an annealer.
+  text_bn: Pawel Gora-র কাছে গবেষণা ইন্টার্নশিপ শুরু করলাম। কাজ <a href='https://arxiv.org/abs/2103.10695'>QROSS</a>-কে এগিয়ে নিয়ে যাওয়া, যাতে অ্যানিলারকে কম বার ডেকেই ট্রাভেলিং সেলসম্যান সমস্যার সমাধান করা যায়।
+- date: May 2024
+  date_bn: মে ২০২৪
+  text: Joined an IBM-GRM project on geometric quantum machine learning with Dhiraj Madan of IBM Quantum India.
+  text_bn: IBM Quantum India-র Dhiraj Madan-এর সঙ্গে জ্যামিতিক কোয়ান্টাম মেশিন লার্নিং নিয়ে একটি IBM-GRM প্রকল্পে যোগ দিলাম।
 - date: Feb 2024
   date_bn: ফেব্রুয়ারি ২০২৪
   text: Took part in the QHack Open Hackathon, working on Walsh-series state preparation.
   text_bn: QHack ওপেন হ্যাকাথনে অংশ নিলাম, কাজ ছিল ওয়ালশ সিরিজ দিয়ে স্টেট প্রিপারেশন নিয়ে।
+- date: Oct 2023
+  date_bn: অক্টোবর ২০২৩
+  text: Started working on the kagome lattice with Sonjoy Majumder at IIT Kharagpur, looking for its ground state with variational quantum algorithms.
+  text_bn: আইআইটি খড়্গপুরে Sonjoy Majumder-এর সঙ্গে কাগোমে ল্যাটিস নিয়ে কাজ শুরু করলাম। লক্ষ্য, ভ্যারিয়েশনাল কোয়ান্টাম অ্যালগরিদম দিয়ে তার গ্রাউন্ড স্টেট খোঁজা।
+- date: May 2023
+  date_bn: মে ২০২৩
+  text: First research internship, at <a href='https://www.vecc.gov.in'>VECC</a> Kolkata with Anand Kumar Dubey, analysing data from the muon chambers of mini-CBM at <a href='https://www.gsi.de/en/'>GSI</a> Darmstadt.
+  text_bn: প্রথম গবেষণা ইন্টার্নশিপ, কলকাতার <a href='https://www.vecc.gov.in'>VECC</a>-তে Anand Kumar Dubey-র কাছে। কাজ ডার্মস্টাটের <a href='https://www.gsi.de/en/'>GSI</a>-এ mini-CBM পরীক্ষার মিউয়ন চেম্বারের ডেটা বিশ্লেষণ।
+- date: "2020"
+  date_bn: "২০২০"
+  text: Joined IIT Kharagpur to study physics, after qualifying in the Joint Entrance Examination (JEE).
+  text_bn: জয়েন্ট এন্ট্রান্স পরীক্ষায় (JEE) উত্তীর্ণ হয়ে পদার্থবিদ্যা পড়তে আইআইটি খড়্গপুরে ভর্তি হলাম।
